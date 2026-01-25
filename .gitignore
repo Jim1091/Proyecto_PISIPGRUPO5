@@ -38,3 +38,6 @@ build/
 .classpath
 .project
 .settings/
+
+### Eclipse Workspace ###
+.metadata/
