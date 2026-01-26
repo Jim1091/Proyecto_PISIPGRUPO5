@@ -1,0 +1,54 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>GESTIÓN DE MATERIALES</title>
+</head>
+
+<body>
+<div layout:fragment="espaciopaginas">
+	
+  <h2>Lista de Materiales</h2>
+
+  <!-- BOTÓN -->
+  <div style="margin-bottom: 20px;">
+    <a th:href="@{/listarmateriales/nuevo}"
+       class="mdc-button mdc-button--raised mdc-button--primary">
+      Nuevo Material
+    </a>
+  </div>
+
+  <!-- TABLA (MISMA ESTRUCTURA) -->
+  <div class="mdc-data-table" style="width:100%;">
+    <table class="mdc-data-table__table">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Descripción</th>
+          <th>Stock</th>
+          <th>Precio</th>
+          <th>Proveedor</th>
+          <th>Fecha de creación</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- EJEMPLO ESTÁTICO -->
+        <tr>
+          <td>Pasta térmica</td>
+          <td>Para disipación de calor</td>
+          <td>15</td>
+          <td>3.50</td>
+          <td>Proveedor ABC</td>
+          <td>25/01/2026</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+</body>
+</html>

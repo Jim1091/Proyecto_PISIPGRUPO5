@@ -1,0 +1,52 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>LISTA DE ÓRDENES</title>
+</head>
+
+<body>
+<div layout:fragment="espaciopaginas">
+
+  <h2>Lista de Órdenes</h2>
+
+  <!-- BOTÓN -->
+  <div style="margin-bottom: 20px;">
+    <a th:href="@{/listarordenes/nuevo}"
+       class="mdc-button mdc-button--raised mdc-button--primary">
+      Nueva Orden
+    </a>
+  </div>
+
+  <!-- TABLA -->
+  <div class="mdc-data-table" style="width:100%;">
+    <table class="mdc-data-table__table">
+      <thead>
+        <tr>
+          <th>Código</th>
+          <th>Cliente</th>
+          <th>Prioridad</th>
+          <th>Estado</th>
+          <th>Técnico</th>
+          <th>Fecha ingreso</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ORD-001</td>
+          <td>Erik Ivan Quishpe</td>
+          <td>Alta</td>
+          <td>En proceso</td>
+          <td>Carlos</td>
+          <td>25/01/2026</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+</body>
+</html>

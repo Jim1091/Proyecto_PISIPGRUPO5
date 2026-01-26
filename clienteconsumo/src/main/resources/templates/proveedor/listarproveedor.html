@@ -1,0 +1,55 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>GESTIÓN DE PROVEEDORES</title>
+</head>
+
+<body>
+<div layout:fragment="espaciopaginas">
+	
+  <h2>Lista de Proveedores</h2>
+
+  <!-- BOTÓN -->
+  <div style="margin-bottom: 20px;">
+    <a th:href="@{/listarproveedores/nuevo}"
+       class="mdc-button mdc-button--raised mdc-button--primary">
+      Nuevo Proveedor
+    </a>
+  </div>
+
+  <!-- TABLA (MISMO FORMATO) -->
+  <div class="mdc-data-table" style="width:100%;">
+    <table class="mdc-data-table__table">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Contacto</th>
+          <th>Teléfono</th>
+          <th>Correo</th>
+          <th>Notas</th>
+          <th>Fecha de creación</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- EJEMPLO ESTÁTICO -->
+        <tr>
+          <td>Proveedor ABC</td>
+          <td>Juan Pérez</td>
+          <td>0987654321</td>
+          <td>proveedor@correo.com</td>
+          <td>Entrega rápida</td>
+          <td>25/01/2026</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+</div>
+</body>
+</html>

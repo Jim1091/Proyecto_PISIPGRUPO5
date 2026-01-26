@@ -1,0 +1,50 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>Diagnóstico</title>
+</head>
+
+<body>
+<div layout:fragment="espaciopaginas">
+
+  <h2>Diagnóstico</h2>
+
+  <div class="listado-acciones">
+    <a th:href="@{/listardiagnosticos/nuevo}"
+       class="mdc-button mdc-button--raised mdc-button--primary">
+      Nuevo Diagnóstico
+    </a>
+  </div>
+
+  <div class="mdc-data-table" style="width:100%;">
+    <table class="mdc-data-table__table">
+      <thead>
+        <tr>
+          <th>Orden</th>
+          <th>Técnico</th>
+          <th>Diagnóstico</th>
+          <th>Observaciones</th>
+          <th>Fecha</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>ORD-0001</td>
+          <td>Carlos Pérez</td>
+          <td>No enciende, posible daño en fuente</td>
+          <td>Revisar voltajes</td>
+          <td>25/01/2026</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+</div>
+</body>
+</html>

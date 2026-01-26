@@ -23164,7 +23164,6 @@ footer .vertical-divider {
 
 /*# sourceMappingURL=../maps/demo/style.css.map */
 
-<style>
 .form-cliente {
   max-width: 650px;
   margin-top: 25px;
@@ -23199,7 +23198,6 @@ footer .vertical-divider {
   outline: none;
   border-color: #ff9800; /* naranja elegante */
 }
-
 .form-actions {
   text-align: center;
   margin-top: 25px;
@@ -23219,4 +23217,52 @@ footer .vertical-divider {
 .btn-guardar:hover {
   background-color: #f57c00;
 }
-</style>
+
+/* Ajuste visual para submenús de Material Dash */
+.mdc-expansion-panel {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.mdc-drawer-submenu {
+  background-color: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Sangría correcta para los subitems */
+.mdc-drawer-submenu .mdc-drawer-link {
+  padding-left: 56px !important;
+}
+/* Submenú Órdenes: que no se vean como botones blancos */
+#ordenes-sub-menu .mdc-drawer-link {
+  display: block !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  color: #fff !important;
+  padding: 10px 16px 10px 56px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  text-align: left !important;
+}
+
+/* Quitar cualquier fondo blanco raro del item */
+#ordenes-sub-menu .mdc-list-item,
+#ordenes-sub-menu .mdc-drawer-item {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Quitar ripple o capas que bloquean el click */
+#ordenes-sub-menu .mdc-list-item__ripple,
+#ordenes-sub-menu .mdc-drawer-link::before,
+#ordenes-sub-menu .mdc-drawer-link::after {
+  background: transparent !important;
+  opacity: 0 !important;
+}
+
+
+

@@ -1,0 +1,47 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>Pagos</title>
+</head>
+
+<body>
+<div layout:fragment="espaciopaginas">
+
+  <h2>Pagos</h2>
+
+  <div class="listado-acciones">
+    <a th:href="@{listarpagos/nuevo}"
+       class="mdc-button mdc-button--raised mdc-button--primary">
+      Nuevo Pago
+    </a>
+  </div>
+
+  <div class="mdc-data-table" style="width:100%;">
+    <table class="mdc-data-table__table">
+      <thead>
+        <tr>
+          <th>Orden</th>
+          <th>Monto</th>
+          <th>Método</th>
+          <th>Fecha</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>ORD-0001</td>
+          <td>25.00</td>
+          <td>Efectivo</td>
+          <td>27/01/2026</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+</body>
+</html>

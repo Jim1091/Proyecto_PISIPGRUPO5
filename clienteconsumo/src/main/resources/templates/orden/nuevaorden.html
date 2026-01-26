@@ -1,0 +1,51 @@
+<div xmlns:th="http://www.thymeleaf.org"
+     xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+     layout:decorate="~{plantilla/plantillaui}"
+     layout:fragment="espaciopaginas">
+
+  <h2>Ingreso de Orden</h2>
+
+  <form class="form-cliente">
+
+    <div class="form-group">
+      <label>Código Orden</label>
+      <input type="text" placeholder="Ingrese el código de la orden">
+    </div>
+
+    <div class="form-group">
+      <label>Cliente</label>
+      <input type="text" placeholder="Ingrese el id o nombre del cliente">
+    </div>
+
+    <div class="form-group">
+      <label>Prioridad</label>
+      <input type="text" placeholder="Ingrese la prioridad">
+    </div>
+	
+    <div class="form-group">
+      <label>Estado</label>
+      <input type="text" placeholder="Ingrese el estado de la orden">
+    </div>
+
+    <div class="form-group">
+      <label>Técnico Asignado</label>
+      <input type="text" placeholder="Ingrese el técnico asignado">
+    </div>
+
+    <div class="form-group">
+      <label>Detalle del Problema</label>
+      <input type="text" placeholder="Describa el problema del equipo">
+    </div>
+
+    <div class="form-group">
+      <label>Observaciones</label>
+      <input type="text" placeholder="Ingrese observaciones si las hay">
+    </div>
+
+    <div class="form-actions">
+      <button type="button" class="btn-guardar">Guardar</button>
+    </div>
+
+  </form>
+
+</div>
