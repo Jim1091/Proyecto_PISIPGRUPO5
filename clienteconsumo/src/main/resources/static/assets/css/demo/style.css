@@ -23163,3 +23163,60 @@ footer .vertical-divider {
 }
 
 /*# sourceMappingURL=../maps/demo/style.css.map */
+
+<style>
+.form-cliente {
+  max-width: 650px;
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  width: 200px;          /* 👈 TODOS los labels igual */
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input {
+  flex: 1;
+  height: 42px;          /* 👈 misma altura */
+  padding: 0 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff9800; /* naranja elegante */
+}
+
+.form-actions {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.btn-guardar {
+  padding: 10px 40px;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  background-color: #ff9800;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.btn-guardar:hover {
+  background-color: #f57c00;
+}
+</style>

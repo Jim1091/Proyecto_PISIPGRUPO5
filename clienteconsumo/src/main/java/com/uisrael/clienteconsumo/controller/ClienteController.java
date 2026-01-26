@@ -10,11 +10,11 @@ public class ClienteController {
 
     @GetMapping
     public String listar() {
-        return "/cliente/listarcliente"; // ruta fisica de la pagina
+        return "cliente/listarcliente"; // ruta fisica de la pagina
     }
 
     @GetMapping("/nuevo")
     public String crear() {
-        return "/cliente/nuevocliente"; // ruta fisica de la pagina
+        return "cliente/nuevocliente"; // ruta fisica de la pagina
     }
 }
