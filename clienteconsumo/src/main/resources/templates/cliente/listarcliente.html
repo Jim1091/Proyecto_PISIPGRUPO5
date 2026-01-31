@@ -9,46 +9,53 @@
 <title>GESTION DE CLIENTES</title>
 </head>
 <body>
-<div layout:fragment="espaciopaginas">
-	
-  <h2>Lista de Cliente</h2>
+	<div layout:fragment="espaciopaginas">
 
-  <!-- BOTÓN -->
-  <div style="margin-bottom: 20px;">
-    <a th:href="@{/listarclientes/nuevo}"
-       class="mdc-button mdc-button--raised mdc-button--primary">
-      Nuevo Cliente
-    </a>
-  </div>
+		<h2>Lista de Cliente</h2>
 
-  <!-- TABLA -->
-  <div class="mdc-data-table" style="width:100%;">
-    <table class="mdc-data-table__table">
-      <thead>
-        <tr>
-          <th>Nombre</th>
-          <th>DNI/C.I./CC)</th>
-          <th>Telefono</th>
-          <th>Email</th>
-          <th>Direccion</th>
-          <th>Fecha de creación</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Erik Ivan Quishpe Parra</td>
-           <td>1725664369</td>
-           <td>0959400076</td>
-          <td>erick-sur@gmail.com</td>
-          <td>Quito,Av Galarza</td>
-          <th>25/01/2026</th>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+		<!-- BOTÓN -->
+		<div style="margin-bottom: 20px;">
+			<a th:href="@{/clientes/nuevo}"
+				class="mdc-button mdc-button--raised mdc-button--primary"> Nuevo
+				Cliente </a>
+		</div>
 
-</div>
-	
+		<!-- TABLA -->	
+			<div class="mdc-data-table" style="width: 100%; text-align: center;">
+    		<table class="mdc-data-table__table" style="width: 100%;">
+				<thead>
+					<tr>
+						<th>Id</th>
+						<th>Nombre</th>
+						<th>Apellido</th>
+						<th>DNI/C.I./CC)</th>
+						<th>Teléfono</th>
+						<th>Email</th>
+						<th>Direccion</th>
+						<th>Fecha de creación</th>
+						<th>Estado</th>
+						<th></th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr th:each="clientedato: ${listacliente}">
+						<td th:text="${clientedato.idCliente}"></td>
+						<td th:text="${clientedato.nombre}"></td>
+						<td th:text="${clientedato.apellido}"></td>
+						<td th:text="${clientedato.ci}"></td>
+						<td th:text="${clientedato.telefono}"></td>
+						<td th:text="${clientedato.correo}"></td>
+						<td th:text="${clientedato.direccion}"></td>
+						<td th:text="${clientedato.creadoEn}"></td>
+						<td th:text="${clientedato.estado}"></td>
+						<td></td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+	</div>
+
 </body>
 
 </html>
