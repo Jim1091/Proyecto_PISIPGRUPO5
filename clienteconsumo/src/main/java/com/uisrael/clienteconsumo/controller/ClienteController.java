@@ -21,13 +21,13 @@ public class ClienteController {
 	@GetMapping
 	public String listar(Model model) {
 		
-		List<ClienteResponseDTO> resultado= clienteServicio.listarCliente(); //traer info de la BD utilizando el api
-		model.addAttribute("listacliente",resultado); //addAttribute(nombre_del_objeto_para_html, objeto)
-		return "/cliente/listarcliente"; //ruta fisica de la pagina
+		List<ClienteResponseDTO> resultado= clienteServicio.listarCliente();
+		model.addAttribute("listacliente",resultado);
+		return "/cliente/listarcliente"; 
 	}
 	
 	@GetMapping("/nuevo")
     public String crear() {
-        return "cliente/nuevocliente"; // ruta fisica de la pagina
+        return "cliente/nuevocliente"; 
     }
 }

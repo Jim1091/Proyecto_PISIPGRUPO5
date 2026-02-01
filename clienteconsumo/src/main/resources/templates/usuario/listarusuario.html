@@ -28,24 +28,25 @@
         <tr>
           <th>Usuario</th>
           <th>Nombre</th>
+          <th>Apellido</th>
           <th>Rol</th>
-          <th>Correo</th>
           <th>Teléfono</th>
-          <th>Activo</th>
-          <th>Fecha de creación</th>
+          <th>Correo</th>
+          <th>Estado</th>
         </tr>
       </thead>
 
       <tbody>
         <!-- EJEMPLO ESTÁTICO -->
         <tr>
-          <td>cquishpe</td>
-          <td>Carlos Quishpe</td>
-          <td>Técnico</td>
-          <td>carlos@mail.com</td>
-          <td>0999999999</td>
-          <td>Sí</td>
-          <td>25/01/2026</td>
+        <tr th:each="usuariodato: ${listausuario}">
+		<td th:text="${usuariodato.idUsuario}"></td>
+       <td th:text="${usuariodato.nombre}"></td>
+       <td th:text="${usuariodato.apellido}"></td>
+       <td th:text="${usuariodato.rol}"></td>
+       <td th:text="${usuariodato.telefono}"></td>
+       <td th:text="${usuariodato.correo}"></td>
+       <td th:text="${usuariodato.estado}"></td>
         </tr>
 
       </tbody>
