@@ -11,7 +11,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.EntregaJpa;
 
 public interface IEntregaJpaRepositorio extends JpaRepository<EntregaJpa, Integer> {
 
-	// 1️ Entregas realizadas por un usuario específico
+	/*// 1️ Entregas realizadas por un usuario específico
     @Query("SELECT e FROM EntregaJpa e WHERE e.entregadoPor = :idUsuario")
     List<EntregaJpa> buscarPorEntregadoPor(@Param("idUsuario") int idUsuario);
 
@@ -24,6 +24,6 @@ public interface IEntregaJpaRepositorio extends JpaRepository<EntregaJpa, Intege
 
     // 3️ Entregas asociadas a una orden específica
     @Query("SELECT e FROM EntregaJpa e WHERE e.fkOrden.idOrden = :idOrden")
-    List<EntregaJpa> buscarPorOrden(@Param("idOrden") int idOrden);
+    List<EntregaJpa> buscarPorOrden(@Param("idOrden") int idOrden);*/
 	
 }

@@ -11,7 +11,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.MaterialJpa;
 
 public interface IMaterialJpaRepositorio extends JpaRepository<MaterialJpa, Integer>{
 
-	// 1️ Buscar materiales activos
+	/*// 1️ Buscar materiales activos
     @Query("SELECT m FROM MaterialJpa m WHERE m.estado = true")
     List<MaterialJpa> listarMaterialesActivos();
 
@@ -21,6 +21,6 @@ public interface IMaterialJpaRepositorio extends JpaRepository<MaterialJpa, Inte
 
     // 3️ Buscar materiales con costo de venta mayor a un valor
     @Query("SELECT m FROM MaterialJpa m WHERE m.costoVenta > :costo")
-    List<MaterialJpa> buscarPorCostoVentaMayor(@Param("costo") BigDecimal costo);
+    List<MaterialJpa> buscarPorCostoVentaMayor(@Param("costo") BigDecimal costo);*/
 	
 }

@@ -10,7 +10,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.EstadoOrdenJpa;
 
 public interface IEstadoOrdenJpaRepositorio extends JpaRepository<EstadoOrdenJpa, Integer> {
 
-	// 1️ Buscar estado por nombre
+	/*// 1️ Buscar estado por nombre
     @Query("SELECT e FROM EstadoOrdenJpa e WHERE e.nombre = :nombre")
     EstadoOrdenJpa buscarPorNombre(@Param("nombre") String nombre);
 
@@ -20,6 +20,6 @@ public interface IEstadoOrdenJpaRepositorio extends JpaRepository<EstadoOrdenJpa
 
     // 3️ Buscar estado por ID mayor a un valor (consulta condicional)
     @Query("SELECT e FROM EstadoOrdenJpa e WHERE e.idEstado > :id")
-    List<EstadoOrdenJpa> buscarEstadosMayoresA(@Param("id") int id);
+    List<EstadoOrdenJpa> buscarEstadosMayoresA(@Param("id") int id);*/
 	
 }

@@ -10,7 +10,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.ClienteJpa;
 
 public interface IClienteJpaRepositorio extends JpaRepository<ClienteJpa, Integer>{
 	
-	// 1️ 1: Clientes activos (por estado)
+	/*// 1️ 1: Clientes activos (por estado)
     @Query("SELECT c FROM ClienteJpa c WHERE c.estado = true")
     List<ClienteJpa> listarClientesActivos();
 
@@ -22,5 +22,5 @@ public interface IClienteJpaRepositorio extends JpaRepository<ClienteJpa, Intege
 
     // 3️ Buscar cliente por cédula (CI)
     @Query("SELECT c FROM ClienteJpa c WHERE c.correo = :correo AND c.estado = true")
-    ClienteJpa buscarClienteActivoPorCorreo(@Param("correo") String correo);
+    ClienteJpa buscarClienteActivoPorCorreo(@Param("correo") String correo);*/
 }

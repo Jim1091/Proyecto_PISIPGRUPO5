@@ -11,7 +11,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.PagoJpa;
 
 public interface IPagoJpaRepositorio extends JpaRepository<PagoJpa, Integer> {
 
-	// 1️ Buscar pagos por orden
+	/*// 1️ Buscar pagos por orden
     @Query("SELECT p FROM PagoJpa p WHERE p.fkOrden.idOrden = :idOrden")
     List<PagoJpa> buscarPorOrden(@Param("idOrden") int idOrden);
 
@@ -21,6 +21,6 @@ public interface IPagoJpaRepositorio extends JpaRepository<PagoJpa, Integer> {
 
     // 3️ Buscar pagos mayores a un monto
     @Query("SELECT p FROM PagoJpa p WHERE p.monto > :monto")
-    List<PagoJpa> buscarPorMontoMayor(@Param("monto") BigDecimal monto);
+    List<PagoJpa> buscarPorMontoMayor(@Param("monto") BigDecimal monto);*/
 	
 }

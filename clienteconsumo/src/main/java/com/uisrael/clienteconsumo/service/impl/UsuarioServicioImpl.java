@@ -28,7 +28,4 @@ public class UsuarioServicioImpl implements IUsuarioServicio{
 		webcliente.post().uri("/usuario").bodyValue(dto).retrieve().toBodilessEntity().block();
 		
 	}
-	
-	
-	
 }

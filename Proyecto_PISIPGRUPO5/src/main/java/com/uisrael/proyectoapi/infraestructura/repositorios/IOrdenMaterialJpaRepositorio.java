@@ -11,7 +11,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.OrdenMaterialJpa
 
 public interface IOrdenMaterialJpaRepositorio extends JpaRepository<OrdenMaterialJpa, Integer> {
 	
-	// 1️ Buscar materiales usados en una orden
+	/*// 1️ Buscar materiales usados en una orden
     @Query("SELECT om FROM OrdenMaterialJpa om WHERE om.fkOrden.idOrden = :idOrden")
     List<OrdenMaterialJpa> buscarPorOrden(@Param("idOrden") int idOrden);
 
@@ -21,6 +21,6 @@ public interface IOrdenMaterialJpaRepositorio extends JpaRepository<OrdenMateria
 
     // 3️ Buscar registros con precio mayor a un valor
     @Query("SELECT om FROM OrdenMaterialJpa om WHERE om.precioUnitario > :precio")
-    List<OrdenMaterialJpa> buscarPorPrecioMayor(@Param("precio") BigDecimal precio);
+    List<OrdenMaterialJpa> buscarPorPrecioMayor(@Param("precio") BigDecimal precio);*/
 	
 }

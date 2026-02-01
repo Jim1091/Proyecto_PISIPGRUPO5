@@ -10,7 +10,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.OrdenJpa;
 
 public interface IOrdenJpaRepositorio extends JpaRepository<OrdenJpa, Integer>{
 
-	// 1️ Buscar órdenes activas
+	/*// 1️ Buscar órdenes activas
     @Query("SELECT o FROM OrdenJpa o WHERE o.estado = true")
     List<OrdenJpa> listarOrdenesActivas();
 
@@ -20,6 +20,6 @@ public interface IOrdenJpaRepositorio extends JpaRepository<OrdenJpa, Integer>{
 
     // 3️ Buscar órdenes por cliente
     @Query("SELECT o FROM OrdenJpa o WHERE o.fkCliente.idCliente = :idCliente")
-    List<OrdenJpa> buscarPorCliente(@Param("idCliente") int idCliente);
+    List<OrdenJpa> buscarPorCliente(@Param("idCliente") int idCliente);*/
 	
 }

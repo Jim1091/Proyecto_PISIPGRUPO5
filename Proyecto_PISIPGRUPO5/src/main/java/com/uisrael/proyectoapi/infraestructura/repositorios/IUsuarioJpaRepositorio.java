@@ -10,7 +10,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.UsuarioJpa;
 
 public interface IUsuarioJpaRepositorio extends JpaRepository<UsuarioJpa, Integer>{
 
-	// 1️ Listar usuarios activos
+	/*// 1️ Listar usuarios activos
     @Query("SELECT u FROM UsuarioJpa u WHERE u.estado = true")
     List<UsuarioJpa> listarUsuariosActivos();
 
@@ -20,6 +20,6 @@ public interface IUsuarioJpaRepositorio extends JpaRepository<UsuarioJpa, Intege
 
     // 3️ Buscar usuario por nombre de usuario
     @Query("SELECT u FROM UsuarioJpa u WHERE u.usuario = :usuario")
-    UsuarioJpa buscarPorUsuario(@Param("usuario") String usuario);
+    UsuarioJpa buscarPorUsuario(@Param("usuario") String usuario);*/
 	
 }

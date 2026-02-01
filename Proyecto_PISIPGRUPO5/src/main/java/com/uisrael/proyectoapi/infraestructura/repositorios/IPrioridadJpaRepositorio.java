@@ -10,7 +10,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.PrioridadJpa;
 
 public interface IPrioridadJpaRepositorio extends JpaRepository<PrioridadJpa, Integer> {
 
-	// 1️ Buscar prioridad por nombre
+	/*// 1️ Buscar prioridad por nombre
     @Query("SELECT p FROM PrioridadJpa p WHERE p.nombre = :nombre")
     PrioridadJpa buscarPorNombre(@Param("nombre") String nombre);
 
@@ -20,6 +20,6 @@ public interface IPrioridadJpaRepositorio extends JpaRepository<PrioridadJpa, In
 
     // 3️ Buscar prioridades con órdenes activas
     @Query("SELECT DISTINCT p FROM PrioridadJpa p JOIN p.orden o WHERE o.estado = true")
-    List<PrioridadJpa> listarPrioridadesOrdenesActivas();
+    List<PrioridadJpa> listarPrioridadesOrdenesActivas();*/
 	
 }
