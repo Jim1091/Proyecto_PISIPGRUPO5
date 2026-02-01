@@ -1,4 +1,4 @@
-package com.uisrael.clienteconsumo.model.dto;
+package com.uisrael.clienteconsumo.model.dto.response;
 
 import java.math.BigDecimal;
 

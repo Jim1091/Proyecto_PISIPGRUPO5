@@ -7,7 +7,8 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
-import com.uisrael.clienteconsumo.model.dto.ClienteResponseDTO;
+
+import com.uisrael.clienteconsumo.model.dto.response.ClienteResponseDTO;
 import com.uisrael.clienteconsumo.service.IClienteServicio;
 
 @Controller

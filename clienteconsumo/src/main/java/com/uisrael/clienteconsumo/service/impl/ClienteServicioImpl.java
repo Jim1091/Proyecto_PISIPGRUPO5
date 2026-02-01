@@ -5,8 +5,8 @@ import java.util.List;
 import org.springframework.stereotype.Service;
 import org.springframework.web.reactive.function.client.WebClient;
 
-import com.uisrael.clienteconsumo.model.dto.ClienteRequestDTO;
-import com.uisrael.clienteconsumo.model.dto.ClienteResponseDTO;
+import com.uisrael.clienteconsumo.model.dto.request.ClienteRequestDTO;
+import com.uisrael.clienteconsumo.model.dto.response.ClienteResponseDTO;
 import com.uisrael.clienteconsumo.service.IClienteServicio;
 
 @Service

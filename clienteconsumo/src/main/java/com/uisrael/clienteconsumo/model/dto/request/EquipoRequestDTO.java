@@ -1,9 +1,9 @@
-package com.uisrael.clienteconsumo.model.dto;
+package com.uisrael.clienteconsumo.model.dto.request;
 
 import lombok.Data;
 
 @Data
-public class EquipoResponseDTO {
+public class EquipoRequestDTO {
 
 	private int idEquipo;
     private String tipo;

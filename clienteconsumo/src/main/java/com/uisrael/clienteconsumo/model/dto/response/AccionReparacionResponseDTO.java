@@ -1,11 +1,11 @@
-package com.uisrael.clienteconsumo.model.dto;
+package com.uisrael.clienteconsumo.model.dto.response;
 
 import java.time.LocalDateTime;
 
 import lombok.Data;
 
 @Data
-public class AccionReparacionRequestDTO {
+public class AccionReparacionResponseDTO {
 
 	private int idAccion;
     private int tecnicoId;

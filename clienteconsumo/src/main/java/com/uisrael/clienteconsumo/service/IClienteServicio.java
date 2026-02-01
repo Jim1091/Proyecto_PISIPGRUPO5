@@ -2,8 +2,8 @@ package com.uisrael.clienteconsumo.service;
 
 import java.util.List;
 
-import com.uisrael.clienteconsumo.model.dto.ClienteRequestDTO;
-import com.uisrael.clienteconsumo.model.dto.ClienteResponseDTO;
+import com.uisrael.clienteconsumo.model.dto.request.ClienteRequestDTO;
+import com.uisrael.clienteconsumo.model.dto.response.ClienteResponseDTO;
 
 public interface IClienteServicio {
 
