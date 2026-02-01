@@ -15,7 +15,7 @@
 
   <!-- BOTÓN -->
   <div style="margin-bottom: 20px;">
-    <a th:href="@{/listarmateriales/nuevo}"
+    <a th:href="@{/materiales/nuevo}"
        class="mdc-button mdc-button--raised mdc-button--primary">
       Nuevo Material
     </a>
@@ -26,25 +26,31 @@
     <table class="mdc-data-table__table">
       <thead>
         <tr>
+          <th>Id</th>
+          <th>Código</th>
           <th>Nombre</th>
           <th>Descripción</th>
+          <th>Costo de compra</th>
+          <th>Costo de venta</th>
           <th>Stock</th>
-          <th>Precio</th>
-          <th>Proveedor</th>
-          <th>Fecha de creación</th>
+          <th>Estado</th>
+          <th></th>
         </tr>
       </thead>
 
       <tbody>
-        <!-- EJEMPLO ESTÁTICO -->
-        <tr>
-          <td>Pasta térmica</td>
-          <td>Para disipación de calor</td>
-          <td>15</td>
-          <td>3.50</td>
-          <td>Proveedor ABC</td>
-          <td>25/01/2026</td>
-        </tr>
+       	 <tr th:each="materialdato: ${listamaterial}">
+			<td th:text="${materialdato.idMaterial}"></td>
+			<td th:text="${materialdato.codigoMaterial}"></td>
+			<td th:text="${materialdato.nombre}"></td>
+			<td th:text="${materialdato.stock}"></td>
+			<td th:text="${clientedato.creadoEn}"></td>
+			<td th:text="${clientedato.estado}"></td>
+			<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i class="fa-solid fa-pen-to-square"></i></a>
+			<a href="" class="btn btn-sm btn-danger" title="Eliminar" onclick="return confirm('Seguro que deseas Eliminar?');">
+			<i class="fa-solid fa-trash"></i></a>
+			</td>
+		</tr>
       </tbody>
     </table>
   </div>
