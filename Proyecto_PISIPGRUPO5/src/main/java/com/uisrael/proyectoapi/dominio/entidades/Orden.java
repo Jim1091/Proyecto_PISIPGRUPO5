@@ -1,6 +1,6 @@
 package com.uisrael.proyectoapi.dominio.entidades;
 
-import java.math.BigDecimal;
+import java.math.BigDecimal;	
 import java.time.LocalDateTime;
 
 public final class Orden {
@@ -15,10 +15,15 @@ public final class Orden {
 	private final boolean pagado;
 	private final LocalDateTime creadoEn;
 	private final boolean estado; //true: activo - false: eliminado
+	private Cliente fkCliente;
+	private Prioridad fkPrioridad;
+	private EstadoOrden fkEstadoOrden;
+	private Usuario fkUsuario;
 	
 	public Orden(int idOrden, String codigoOrden, LocalDateTime fechaIngreso, LocalDateTime fechaSalida,
 			String detalleProblema, String observaciones, BigDecimal totalCobro, boolean pagado, LocalDateTime creadoEn,
-			boolean estado) {
+			boolean estado, Cliente fkCliente, Prioridad fkPrioridad, EstadoOrden fkEstadoOrden, Usuario fkUsuario) {
+		super();
 		this.idOrden = idOrden;
 		this.codigoOrden = codigoOrden;
 		this.fechaIngreso = fechaIngreso;
@@ -29,6 +34,42 @@ public final class Orden {
 		this.pagado = pagado;
 		this.creadoEn = creadoEn;
 		this.estado = estado;
+		this.fkCliente = fkCliente;
+		this.fkPrioridad = fkPrioridad;
+		this.fkEstadoOrden = fkEstadoOrden;
+		this.fkUsuario = fkUsuario;
+	}
+
+	public Cliente getFkCliente() {
+		return fkCliente;
+	}
+
+	public void setFkCliente(Cliente fkCliente) {
+		this.fkCliente = fkCliente;
+	}
+
+	public Prioridad getFkPrioridad() {
+		return fkPrioridad;
+	}
+
+	public void setFkPrioridad(Prioridad fkPrioridad) {
+		this.fkPrioridad = fkPrioridad;
+	}
+
+	public EstadoOrden getFkEstadoOrden() {
+		return fkEstadoOrden;
+	}
+
+	public void setFkEstadoOrden(EstadoOrden fkEstadoOrden) {
+		this.fkEstadoOrden = fkEstadoOrden;
+	}
+
+	public Usuario getFkUsuario() {
+		return fkUsuario;
+	}
+
+	public void setFkUsuario(Usuario fkUsuario) {
+		this.fkUsuario = fkUsuario;
 	}
 
 	public int getIdOrden() {
@@ -76,6 +117,7 @@ public final class Orden {
 		return "Orden [idOrden=" + idOrden + ", codigoOrden=" + codigoOrden + ", fechaIngreso=" + fechaIngreso
 				+ ", fechaSalida=" + fechaSalida + ", detalleProblema=" + detalleProblema + ", observaciones="
 				+ observaciones + ", totalCobro=" + totalCobro + ", pagado=" + pagado + ", creadoEn=" + creadoEn
-				+ ", estado=" + estado + "]";
+				+ ", estado=" + estado + ", fkCliente=" + fkCliente + ", fkPrioridad=" + fkPrioridad
+				+ ", fkEstadoOrden=" + fkEstadoOrden + ", fkUsuario=" + fkUsuario + "]";
 	}
 }

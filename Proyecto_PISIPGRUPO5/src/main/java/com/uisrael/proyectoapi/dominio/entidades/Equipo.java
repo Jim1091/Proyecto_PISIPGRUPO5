@@ -9,9 +9,11 @@ public final class Equipo {
     private final String serial;
     private final String estadoEquipo;
     private final String observaciones;
+    private Orden fkOrden;
     
 	public Equipo(int idEquipo, String tipo, String marca, String modelo, String serial, String estadoEquipo,
-			String observaciones) {
+			String observaciones, Orden fkOrden) {
+		super();
 		this.idEquipo = idEquipo;
 		this.tipo = tipo;
 		this.marca = marca;
@@ -19,6 +21,15 @@ public final class Equipo {
 		this.serial = serial;
 		this.estadoEquipo = estadoEquipo;
 		this.observaciones = observaciones;
+		this.fkOrden = fkOrden;
+	}
+
+	public Orden getFkOrden() {
+		return fkOrden;
+	}
+
+	public void setFkOrden(Orden fkOrden) {
+		this.fkOrden = fkOrden;
 	}
 
 	public int getIdEquipo() {
@@ -52,6 +63,7 @@ public final class Equipo {
 	@Override
 	public String toString() {
 		return "Equipo [idEquipo=" + idEquipo + ", tipo=" + tipo + ", marca=" + marca + ", modelo=" + modelo
-				+ ", serial=" + serial + ", estadoEquipo=" + estadoEquipo + ", observaciones=" + observaciones + "]";
+				+ ", serial=" + serial + ", estadoEquipo=" + estadoEquipo + ", observaciones=" + observaciones
+				+ ", fkOrden=" + fkOrden + "]";
 	}
 }

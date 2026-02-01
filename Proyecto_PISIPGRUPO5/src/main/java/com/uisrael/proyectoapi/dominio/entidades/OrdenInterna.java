@@ -11,9 +11,11 @@ public final class OrdenInterna {
     private final String observaciones;
     private final int creadoPor;
     private final LocalDateTime creadoEn;
+    private Orden fkOrden;
     
 	public OrdenInterna(int idOrdenInterna, int tecnicoId, int estadoId, String diagnostico, String observaciones,
-			int creadoPor, LocalDateTime creadoEn) {
+			int creadoPor, LocalDateTime creadoEn, Orden fkOrden) {
+		super();
 		this.idOrdenInterna = idOrdenInterna;
 		this.tecnicoId = tecnicoId;
 		this.estadoId = estadoId;
@@ -21,6 +23,15 @@ public final class OrdenInterna {
 		this.observaciones = observaciones;
 		this.creadoPor = creadoPor;
 		this.creadoEn = creadoEn;
+		this.fkOrden = fkOrden;
+	}
+
+	public Orden getFkOrden() {
+		return fkOrden;
+	}
+
+	public void setFkOrden(Orden fkOrden) {
+		this.fkOrden = fkOrden;
 	}
 
 	public int getIdOrdenInterna() {
@@ -55,6 +66,6 @@ public final class OrdenInterna {
 	public String toString() {
 		return "OrdenInterna [idOrdenInterna=" + idOrdenInterna + ", tecnicoId=" + tecnicoId + ", estadoId=" + estadoId
 				+ ", diagnostico=" + diagnostico + ", observaciones=" + observaciones + ", creadoPor=" + creadoPor
-				+ ", creadoEn=" + creadoEn + "]";
+				+ ", creadoEn=" + creadoEn + ", fkOrden=" + fkOrden + "]";
 	}
 }

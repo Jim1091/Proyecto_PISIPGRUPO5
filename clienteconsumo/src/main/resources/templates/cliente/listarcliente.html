@@ -34,6 +34,7 @@
 						<th>Direccion</th>
 						<th>Fecha de creación</th>
 						<th>Estado</th>
+						<th>Acciones</th>
 						<th></th>
 					</tr>
 				</thead>
@@ -48,7 +49,10 @@
 						<td th:text="${clientedato.direccion}"></td>
 						<td th:text="${clientedato.creadoEn}"></td>
 						<td th:text="${clientedato.estado}"></td>
-						<td></td>
+						<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i class="fa-solid fa-pen-to-square"></i></a>
+							<a href="" class="btn btn-sm btn-danger" title="Eliminar" onclick="return confirm('Seguro que deseas Eliminar?');">
+							<i class="fa-solid fa-trash"></i></a>
+						</td>
 					</tr>
 				</tbody>
 			</table>

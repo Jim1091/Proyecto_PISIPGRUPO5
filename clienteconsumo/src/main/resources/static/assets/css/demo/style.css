@@ -33,6 +33,11 @@
   border: 0;
 }
 
+.logo-img {
+  max-width: 180px;   /* ajusta a tu gusto */
+  height: auto;
+}
+
 .mdc-button:active {
   outline: none;
 }
@@ -23264,5 +23269,33 @@ footer .vertical-divider {
   opacity: 0 !important;
 }
 
+/* Submenú Clientes: que no se vean como botones blancos */
+#clientes-sub-menu .mdc-drawer-link {
+  display: block !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  color: #fff !important;
+  padding: 10px 16px 10px 56px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  text-align: left !important;
+}
+
+/* Quitar cualquier fondo blanco raro del item */
+#clientes-sub-menu .mdc-list-item,
+#clientes-sub-menu .mdc-drawer-item {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Quitar ripple o capas que bloquean el click */
+#clientes-sub-menu .mdc-list-item__ripple,
+#clientes-sub-menu .mdc-drawer-link::before,
+#clientes-sub-menu .mdc-drawer-link::after {
+  background: transparent !important;
+  opacity: 0 !important;
+}
 
 

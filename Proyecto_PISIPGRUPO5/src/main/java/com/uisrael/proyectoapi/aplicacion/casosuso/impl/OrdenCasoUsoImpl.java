@@ -1,7 +1,6 @@
 package com.uisrael.proyectoapi.aplicacion.casosuso.impl;
 
-import java.util.List;		
-import java.util.Optional;
+import java.util.List;			
 
 import com.uisrael.proyectoapi.aplicacion.casosuso.entradas.IOrdenCasoUso;
 import com.uisrael.proyectoapi.dominio.entidades.Orden;

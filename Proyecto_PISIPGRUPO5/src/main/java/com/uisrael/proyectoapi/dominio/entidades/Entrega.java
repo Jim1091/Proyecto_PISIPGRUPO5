@@ -9,13 +9,25 @@ public final class Entrega {
     private final int recibidoPor;
     private final LocalDateTime fechaEntrega;
     private final String notas;
+    private Orden fkOrden;
     
-	public Entrega(int idEntrega, int entregadoPor, int recibidoPor, LocalDateTime fechaEntrega, String notas) {
+	public Entrega(int idEntrega, int entregadoPor, int recibidoPor, LocalDateTime fechaEntrega, String notas,
+			Orden fkOrden) {
+		super();
 		this.idEntrega = idEntrega;
 		this.entregadoPor = entregadoPor;
 		this.recibidoPor = recibidoPor;
 		this.fechaEntrega = fechaEntrega;
 		this.notas = notas;
+		this.fkOrden = fkOrden;
+	}
+
+	public Orden getFkOrden() {
+		return fkOrden;
+	}
+
+	public void setFkOrden(Orden fkOrden) {
+		this.fkOrden = fkOrden;
 	}
 
 	public int getIdEntrega() {
@@ -41,6 +53,6 @@ public final class Entrega {
 	@Override
 	public String toString() {
 		return "Entrega [idEntrega=" + idEntrega + ", entregadoPor=" + entregadoPor + ", recibidoPor=" + recibidoPor
-				+ ", fechaEntrega=" + fechaEntrega + ", notas=" + notas + "]";
+				+ ", fechaEntrega=" + fechaEntrega + ", notas=" + notas + ", fkOrden=" + fkOrden + "]";
 	}
 }

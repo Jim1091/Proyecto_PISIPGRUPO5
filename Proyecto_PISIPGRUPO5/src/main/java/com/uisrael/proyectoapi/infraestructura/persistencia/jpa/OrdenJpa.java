@@ -1,10 +1,8 @@
 package com.uisrael.proyectoapi.infraestructura.persistencia.jpa;
 
-import java.io.Serializable;	
+import java.io.Serializable;		
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
-import java.util.List;
-
 import org.hibernate.annotations.CreationTimestamp;
 
 import jakarta.persistence.Column;
@@ -14,7 +12,6 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
-import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 import lombok.Data;
 
@@ -57,7 +54,7 @@ public class OrdenJpa implements Serializable{
 	@JoinColumn(name = "fkUsuario")
 	private UsuarioJpa fkUsuario;
 	
-	@OneToMany(mappedBy = "fkOrden")
+	/*@OneToMany(mappedBy = "fkOrden")
     private List<EquipoJpa> equipo;
 	
 	@OneToMany(mappedBy = "fkOrden")
@@ -76,5 +73,5 @@ public class OrdenJpa implements Serializable{
     private List<AccionReparacionJpa> accion_reparacion;
 	
 	@OneToMany(mappedBy = "fkOrden")
-    private List<OrdenMaterialJpa> orden_material;
+    private List<OrdenMaterialJpa> orden_material;*/
 }

@@ -1,6 +1,6 @@
 package com.uisrael.proyectoapi.infraestructura.persistencia.jpa;
 
-import java.io.Serializable;
+import java.io.Serializable;	
 import java.time.LocalDateTime;
 
 import org.hibernate.annotations.CreationTimestamp;
