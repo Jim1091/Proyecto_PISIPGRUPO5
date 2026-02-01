@@ -43,9 +43,11 @@
 			<td th:text="${materialdato.idMaterial}"></td>
 			<td th:text="${materialdato.codigoMaterial}"></td>
 			<td th:text="${materialdato.nombre}"></td>
+			<td th:text="${materialdato.descripcion}"></td>
+			<td th:text="${materialdato.costoCompra}"></td>
+			<td th:text="${materialdato.costoVenta}"></td>
 			<td th:text="${materialdato.stock}"></td>
-			<td th:text="${clientedato.creadoEn}"></td>
-			<td th:text="${clientedato.estado}"></td>
+			<td th:text="${materialdato.estado}"></td>
 			<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i class="fa-solid fa-pen-to-square"></i></a>
 			<a href="" class="btn btn-sm btn-danger" title="Eliminar" onclick="return confirm('Seguro que deseas Eliminar?');">
 			<i class="fa-solid fa-trash"></i></a>

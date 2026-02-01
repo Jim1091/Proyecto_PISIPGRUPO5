@@ -22,13 +22,13 @@ private final WebClient webmaterial;
 	//listar
 	@Override
 	public List<MaterialResponseDTO> listarMaterial() {
-		return webmaterial.get().uri("/materiales").retrieve().bodyToFlux(MaterialResponseDTO.class).collectList().block();
+		return webmaterial.get().uri("/material").retrieve().bodyToFlux(MaterialResponseDTO.class).collectList().block();
 	}
 	
 	//crear
 	@Override
 	public void crearMaterial(MaterialRequestDTO dto) {
-		webmaterial.post().uri("/materiales").bodyValue(dto).retrieve().toBodilessEntity().block();
+		webmaterial.post().uri("/material").bodyValue(dto).retrieve().toBodilessEntity().block();
 		
 	}
 	

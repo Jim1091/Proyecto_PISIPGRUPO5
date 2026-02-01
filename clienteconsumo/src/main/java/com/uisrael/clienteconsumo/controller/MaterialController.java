@@ -23,11 +23,11 @@ public class MaterialController {
 		
 		List<MaterialResponseDTO> resultado= materialServicio.listarMaterial();
 		model.addAttribute("listamaterial",resultado);
-		return "/material/listarmaterial"; 
+		return "/inventario/material/listarmaterial"; 
 	}
 	
 	@GetMapping("/nuevo")
     public String crear() {
-        return "material/nuevomaterial"; 
+        return "/inventario/material/nuevomaterial"; 
     }
 }
