@@ -10,7 +10,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.EquipoJpa;
 
 public interface IEquipoJpaRepositorio extends JpaRepository<EquipoJpa, Integer> {
 
-	// 1️ Buscar equipos por tipo
+	/*// 1️ Buscar equipos por tipo
     @Query("SELECT e FROM EquipoJpa e WHERE e.tipo = :tipo")
     List<EquipoJpa> buscarPorTipo(@Param("tipo") String tipo);
 
@@ -20,6 +20,6 @@ public interface IEquipoJpaRepositorio extends JpaRepository<EquipoJpa, Integer>
 
     // 3️ Buscar equipos asociados a una orden específica
     @Query("SELECT e FROM EquipoJpa e WHERE e.fkOrden.idOrden = :idOrden")
-    List<EquipoJpa> buscarPorOrden(@Param("idOrden") int idOrden);
+    List<EquipoJpa> buscarPorOrden(@Param("idOrden") int idOrden);*/
 	
 }

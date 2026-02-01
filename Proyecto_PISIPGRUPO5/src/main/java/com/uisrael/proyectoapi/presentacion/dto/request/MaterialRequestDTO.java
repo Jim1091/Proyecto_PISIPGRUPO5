@@ -3,6 +3,8 @@ package com.uisrael.proyectoapi.presentacion.dto.request;
 import java.math.BigDecimal;
 
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.PositiveOrZero;
 import lombok.Data;
 @Data
 public class MaterialRequestDTO {
@@ -13,11 +15,11 @@ public class MaterialRequestDTO {
 	private  String nombre;
 	@NotBlank
 	private  String descripcion;
-	@NotBlank
+	@NotNull
 	private  BigDecimal costoCompra;
-	@NotBlank
+	@NotNull
 	private  BigDecimal costoVenta;
-	@NotBlank
+	@PositiveOrZero
 	private  Integer stock; 
 	
 	private  boolean estado; 

@@ -10,7 +10,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.AccionReparacion
 
 public interface IAccionReparacionJpaRepositorio extends JpaRepository<AccionReparacionJpa, Integer> {
 	
-	// 1️ Listar acciones por técnico
+	/*// 1️ Listar acciones por técnico
     @Query("SELECT a FROM AccionReparacionJpa a WHERE a.tecnicoId = ?1")
     List<AccionReparacionJpa> buscarPorTecnico(int tecnicoId);
 
@@ -23,6 +23,6 @@ public interface IAccionReparacionJpaRepositorio extends JpaRepository<AccionRep
     List<AccionReparacionJpa> buscarPorRangoFecha(
             LocalDateTime fechaInicio,
             LocalDateTime fechaFin
-    );
+    );*/
 	
 }

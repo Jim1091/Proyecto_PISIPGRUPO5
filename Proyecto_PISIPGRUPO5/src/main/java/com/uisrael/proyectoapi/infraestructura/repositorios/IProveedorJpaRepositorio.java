@@ -9,7 +9,7 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.ProveedorJpa;
 
 public interface IProveedorJpaRepositorio extends JpaRepository<ProveedorJpa, Integer>{
 	
-	// 1️ Listar proveedores activos
+	/*// 1️ Listar proveedores activos
     @Query("SELECT p FROM ProveedorJpa p WHERE p.estado = true")
     List<ProveedorJpa> listarProveedoresActivos();
 
@@ -19,6 +19,6 @@ public interface IProveedorJpaRepositorio extends JpaRepository<ProveedorJpa, In
 
     // 3️ Listar proveedores con materiales registrados
     @Query("SELECT DISTINCT p FROM ProveedorJpa p JOIN p.material m")
-    List<ProveedorJpa> listarProveedoresConMateriales();
+    List<ProveedorJpa> listarProveedoresConMateriales();*/
 	
 }
