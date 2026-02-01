@@ -12,20 +12,20 @@ import com.uisrael.clienteconsumo.service.IUsuarioServicio;
 
 @Service
 public class UsuarioServicioImpl implements IUsuarioServicio{
-	private final WebClient webcliente;
+	private final WebClient webusuario;
 
-	public UsuarioServicioImpl(WebClient webcliente) {
-		this.webcliente = webcliente;
+	public UsuarioServicioImpl(WebClient webusuario) {
+		this.webusuario = webusuario;
 	}
 
 	@Override
 	public List<UsuarioResponseDTO> listarUsuario() {
-		return webcliente.get().uri("/usuario").retrieve().bodyToFlux(UsuarioResponseDTO.class).collectList().block();
+		return webusuario.get().uri("/usuario").retrieve().bodyToFlux(UsuarioResponseDTO.class).collectList().block();
 	}
 
 	@Override
 	public void crearUsuario(UsuarioRequestDTO dto) {
-		webcliente.post().uri("/usuario").bodyValue(dto).retrieve().toBodilessEntity().block();
+		webusuario.post().uri("/usuario").bodyValue(dto).retrieve().toBodilessEntity().block();
 		
 	}
 	
