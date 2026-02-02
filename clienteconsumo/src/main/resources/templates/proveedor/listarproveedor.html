@@ -1,7 +1,7 @@
 <!doctype html>
 <html xmlns:th="http://www.thymeleaf.org"
-      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
-      layout:decorate="/plantilla/plantillaui">
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorate="/plantilla/plantillaui">
 
 <head>
 <meta charset="utf-8">
@@ -9,43 +9,44 @@
 </head>
 
 <body>
-<div layout:fragment="espaciopaginas">
-	
-  <h2>Lista de Proveedores</h2>
+	<div layout:fragment="espaciopaginas">
 
-  <!-- BOTÓN -->
-  <div style="margin-bottom: 20px;">
-    <a th:href="@{/listarproveedores/nuevo}"
-       class="mdc-button mdc-button--raised mdc-button--primary">
-      Nuevo Proveedor
-    </a>
-  </div>
+		<h2>Lista de Proveedores</h2>
 
-  <!-- TABLA (MISMO FORMATO) -->
-  <div class="mdc-data-table" style="width:100%;">
-    <table class="mdc-data-table__table">
-      <thead>
-        <tr>
-          <th>#</th>
-          <th>Nombre</th>
-          <th>Contacto</th>
-          <th>Apellido</th>
-          <th>Teléfono</th>
-          <th>Correo</th>
-          <th>Notas</th>
-          <th>Fecha de creación</th>
-          <th>Estado</th>
-        </tr>
-      </thead>
+		<!-- BOTÓN -->
+		<div style="margin-bottom: 20px;">
+			<a th:href="@{/listarproveedores/nuevo}"
+				class="mdc-button mdc-button--raised mdc-button--primary"> Nuevo
+				Proveedor </a>
+		</div>
 
-      <tbody>
-        
+		<!-- TABLA (MISMO FORMATO) -->
+		<div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
+			<div class="mdc-card p-0">
+				<div class="table-responsive">
+					<table class="table table-hoverable">
+						<thead>
+							<tr>
+								<th>#</th>
+								<th>Nombre</th>
+								<th>Contacto</th>
+								<th>Apellido</th>
+								<th>Teléfono</th>
+								<th>Correo</th>
+								<th>Notas</th>
+								<th>Fecha de creación</th>
+								<th>Estado</th>
+							</tr>
+						</thead>
+
+						<tbody>
 
 
-      </tbody>
-    </table>
-  </div>
 
-</div>
+						</tbody>
+					</table>
+				</div>
+
+			</div>
 </body>
 </html>

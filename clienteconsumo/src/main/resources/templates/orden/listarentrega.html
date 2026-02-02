@@ -1,7 +1,7 @@
 <!doctype html>
 <html xmlns:th="http://www.thymeleaf.org"
-      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
-      layout:decorate="/plantilla/plantillaui">
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorate="/plantilla/plantillaui">
 
 <head>
 <meta charset="utf-8">
@@ -9,41 +9,42 @@
 </head>
 
 <body>
-<div layout:fragment="espaciopaginas">
+	<div layout:fragment="espaciopaginas">
 
-  <h2>Entregas</h2>
+		<h2>Entregas</h2>
 
-  <div class="listado-acciones">
-    <a th:href="@{listarentregas/nuevo}"
-       class="mdc-button mdc-button--raised mdc-button--primary">
-      Nueva Entrega
-    </a>
-  </div>
+		<div class="listado-acciones">
+			<a th:href="@{listarentregas/nuevo}"
+				class="mdc-button mdc-button--raised mdc-button--primary"> Nueva
+				Entrega </a>
+		</div>
 
-  <div class="mdc-data-table" style="width:100%;">
-    <table class="mdc-data-table__table">
-      <thead>
-        <tr>
-          <th>Orden</th>
-          <th>Recibido por</th>
-          <th>Entregado por</th>
-          <th>Fecha entrega</th>
-          <th>Notas</th>
-        </tr>
-      </thead>
+		<div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
+                <div class="mdc-card p-0">
+                  <div class="table-responsive">
+                    <table class="table table-hoverable">
+                      <thead>
+							<tr>
+								<th>Orden</th>
+								<th>Recibido por</th>
+								<th>Entregado por</th>
+								<th>Fecha entrega</th>
+								<th>Notas</th>
+							</tr>
+						</thead>
 
-      <tbody>
-        <tr>
-          <td>ORD-0001</td>
-          <td>Erik Ivan Quishpe</td>
-          <td>Carlos Pérez</td>
-          <td>28/01/2026</td>
-          <td>Equipo entregado conforme</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+						<tbody>
+							<tr>
+								<td>ORD-0001</td>
+								<td>Erik Ivan Quishpe</td>
+								<td>Carlos Pérez</td>
+								<td>28/01/2026</td>
+								<td>Equipo entregado conforme</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
 
-</div>
+			</div>
 </body>
 </html>
