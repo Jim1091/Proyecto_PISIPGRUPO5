@@ -5,7 +5,7 @@
 
 <head>
 <meta charset="utf-8">
-<title>GESTIÓN DE PROVEEDORES</title>
+<title>GESTIÓN DE PROVEEDORES</title> 
 </head>
 
 <body>
@@ -15,7 +15,7 @@
 
   <!-- BOTÓN -->
   <div style="margin-bottom: 20px;">
-    <a th:href="@{/listarproveedores/nuevo}"
+    <a th:href="@{/proveedores/nuevo}"
        class="mdc-button mdc-button--raised mdc-button--primary">
       Nuevo Proveedor
     </a>
@@ -34,12 +34,22 @@
           <th>Correo</th>
           <th>Notas</th>
           <th>Fecha de creación</th>
-          <th>Estado</th>
+          <th>Estado</th>	
         </tr>
       </thead>
 
       <tbody>
-        
+          <tr th:each="proveedordato : ${listaproveedor}">
+          <td th:text="${proveedordato.idProveedor}">1</td>
+          <td th:text="${proveedordato.proveedor}">Proveedor ABC</td>
+          <td th:text="${proveedordato.nombreContacto}">Juan</td>
+          <td th:text="${proveedordato.apellidoContacto}">Pérez</td>
+          <td th:text="${proveedordato.telefono}">0999999999</td>
+          <td th:text="${proveedordato.correo}">correo@proveedor.com</td>
+          <td th:text="${proveedordato.notas}">Observaciones</td>
+          <td th:text="${proveedordato.creadoEn}">2026-02-01</td>
+          <td th:text="${proveedordato.estado}">true</td>
+        </tr>
 
 
       </tbody>

@@ -1,22 +1,34 @@
 package com.uisrael.clienteconsumo.controller;
 
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 
-	@Controller
-	@RequestMapping("/listarentregas") // url
-	public class EntregaController {
+import com.uisrael.clienteconsumo.model.dto.response.EntregaResponseDTO;
+import com.uisrael.clienteconsumo.service.IEntregaServicio;
 
+@Controller
+@RequestMapping("/entregas")
+public class EntregaController {
 
-		    @GetMapping
-		    public String listar() {
-		        return "orden/listarentrega"; // ruta fisica de la pagina
-		    }
+    @Autowired
+    private IEntregaServicio entregaServicio;
 
-		    @GetMapping("/nuevo")
-		    public String crear() {
-		    	 return "orden/nuevaentrega";  // ruta fisica de la pagina
-		    }
+    @GetMapping
+    public String listar(Model model) {
+
+        List<EntregaResponseDTO> resultado = entregaServicio.listarEntrega();
+        model.addAttribute("listaentrega", resultado);
+
+        return "/Orden/listarentrega";
+    }
+
+    @GetMapping("/nuevo")
+    public String crear() {
+        return "Orden/nuevaentrega";
+    }
 }
-

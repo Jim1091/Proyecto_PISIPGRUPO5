@@ -1,7 +1,7 @@
 <!doctype html>
 <html xmlns:th="http://www.thymeleaf.org"
-      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
-      layout:decorate="/plantilla/plantillaui">
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorate="/plantilla/plantillaui">
 
 <head>
 <meta charset="utf-8">
@@ -9,44 +9,55 @@
 </head>
 
 <body>
-<div layout:fragment="espaciopaginas">
+	<div layout:fragment="espaciopaginas">
 
-  <h2>Lista de Órdenes</h2>
+		<h2>Lista de Órdenes</h2>
 
-  <!-- BOTÓN -->
-  <div style="margin-bottom: 20px;">
-    <a th:href="@{/listarordenes/nuevo}"
-       class="mdc-button mdc-button--raised mdc-button--primary">
-      Nueva Orden
-    </a>
-  </div>
+		<!-- BOTÓN -->
+		<div style="margin-bottom: 20px;">
+			<a th:href="@{/ordenes/nuevo}"
+				class="mdc-button mdc-button--raised mdc-button--primary"> Nueva
+				Orden </a>
+		</div>
 
-  <!-- TABLA -->
-  <div class="mdc-data-table" style="width:100%;">
-    <table class="mdc-data-table__table">
-      <thead>
-        <tr>
-          <th>Código</th>
-          <th>Cliente</th>
-          <th>Prioridad</th>
-          <th>Estado</th>
-          <th>Técnico</th>
-          <th>Fecha ingreso</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>ORD-001</td>
-          <td>Erik Ivan Quishpe</td>
-          <td>Alta</td>
-          <td>En proceso</td>
-          <td>Carlos</td>
-          <td>25/01/2026</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+		<!-- TABLA -->
+		<div class="mdc-data-table" style="width: 100%;">
+			<table class="mdc-data-table__table">
+				<thead>
+					<tr>
+						<th>Código</th>
+						<th>Cliente</th>
+						<th>Prioridad</th>
+						<th>Estado</th>
+						<th>Técnico</th>
+						<th>Fecha ingreso</th>
+						<th>Acciones</th>
+					</tr>
+				</thead>
 
-</div>
+				<tbody>
+					<tr th:each="ordendato: ${listaorden}">
+						<td th:text="${ordendato.codigoOrden}"></td>
+						<td th:text="${ordendato.idOrden}"></td>
+						<td th:text="${ordendato.estado ? 'Normal' : 'Urgente'}"></td>
+						<td th:text="${ordendato.estado ? 'Activo' : 'Inactivo'}"></td>
+						<td>No asignado</td>
+						<td
+							th:text="${ordendato.fechaIngreso != null 
+              ? #temporals.format(ordendato.fechaIngreso, 'dd/MM/yyyy HH:mm') 
+              : ''}">
+						</td>
+
+						<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i
+								class="fa-solid fa-pen-to-square"></i></a> <a href=""
+							class="btn btn-sm btn-danger" title="Eliminar"
+							onclick="return confirm('Seguro que deseas Eliminar?');"> <i
+								class="fa-solid fa-trash"></i></a></td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+	</div>
 </body>
 </html>

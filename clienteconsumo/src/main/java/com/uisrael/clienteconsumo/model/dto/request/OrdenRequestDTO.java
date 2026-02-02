@@ -8,7 +8,6 @@ import lombok.Data;
 @Data
 public class OrdenRequestDTO {
 
-	private int idOrden;
 	private String codigoOrden;
 	private LocalDateTime fechaIngreso;
 	private LocalDateTime fechaSalida;
@@ -16,7 +15,6 @@ public class OrdenRequestDTO {
 	private String observaciones;
 	private BigDecimal totalCobro;
 	private boolean pagado;
-	private LocalDateTime creadoEn;
-	private boolean estado; //true: activo - false: eliminado
+	private boolean estado;
 	
 }

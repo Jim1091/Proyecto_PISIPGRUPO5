@@ -17,6 +17,6 @@ public class OrdenResponseDTO {
 	private BigDecimal totalCobro;
 	private boolean pagado;
 	private LocalDateTime creadoEn;
-	private boolean estado; //true: activo - false: eliminado
+	private boolean estado; 
 	
 }

@@ -11,6 +11,5 @@ public class PagoRequestDTO {
     private BigDecimal monto;
     private String metodoPago;
     private LocalDateTime fechaPago;
-    private int registradoPor;
 	
 }

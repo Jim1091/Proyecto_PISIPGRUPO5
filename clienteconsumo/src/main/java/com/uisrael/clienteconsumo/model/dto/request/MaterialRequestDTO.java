@@ -7,7 +7,6 @@ import lombok.Data;
 @Data
 public class MaterialRequestDTO {
 
-	private int idMaterial;
 	private String codigoMaterial;
 	private String nombre;
 	private String descripcion;

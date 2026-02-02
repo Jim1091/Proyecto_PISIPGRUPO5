@@ -7,7 +7,9 @@ import com.uisrael.clienteconsumo.model.dto.response.ProveedorResponseDTO;
 
 public interface IProveedorServicio {
 	
-	List<ProveedorResponseDTO> listarUsuario();
+	List<ProveedorResponseDTO> listarProveedor();
 
-	void crearUsuario(ProveedorRequestDTO dto);
+	void crearProveedor(ProveedorRequestDTO dto);
 }
+
+	

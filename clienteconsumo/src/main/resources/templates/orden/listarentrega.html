@@ -14,7 +14,7 @@
   <h2>Entregas</h2>
 
   <div class="listado-acciones">
-    <a th:href="@{listarentregas/nuevo}"
+    <a th:href="@{/entregas/nuevo}"
        class="mdc-button mdc-button--raised mdc-button--primary">
       Nueva Entrega
     </a>
@@ -33,12 +33,12 @@
       </thead>
 
       <tbody>
-        <tr>
-          <td>ORD-0001</td>
-          <td>Erik Ivan Quishpe</td>
-          <td>Carlos Pérez</td>
-          <td>28/01/2026</td>
-          <td>Equipo entregado conforme</td>
+        <tr th:each="entregadato : ${listaentrega}">
+          <td th:text="${entregadato.orden}"></td>
+          <td th:text="${entregadato.recibidoPor}"></td>
+          <td th:text="${entregadato.entregadoPor}"></td>
+          <td th:text="${entregadato.fechaEntrega}"></td>
+          <td th:text="${entregadato.notas}"></td>
         </tr>
       </tbody>
     </table>

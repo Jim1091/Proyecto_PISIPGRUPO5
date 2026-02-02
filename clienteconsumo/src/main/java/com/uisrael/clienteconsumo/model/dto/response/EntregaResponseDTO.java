@@ -7,6 +7,7 @@ import lombok.Data;
 @Data
 public class EntregaResponseDTO {
 
+	private int Orden;
 	private int idEntrega;
     private int entregadoPor;
     private int recibidoPor;
