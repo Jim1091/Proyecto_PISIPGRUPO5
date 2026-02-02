@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 
 import com.uisrael.clienteconsumo.model.dto.response.ReparacionResponseDTO;
 import com.uisrael.clienteconsumo.service.IReparacionServicio;
-
+ 
 @Controller
 @RequestMapping("/reparaciones")
 public class ReparacionController {
