@@ -1,0 +1,46 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>Nueva Entrega</title>
+</head>
+
+<body>
+<div layout:fragment="espaciopaginas">
+
+<h2>Nueva Entrega</h2>
+
+<form class="form-cliente">
+
+  <div class="form-group">
+    <label>Orden</label>
+    <input type="text" placeholder="Ingrese el código de la orden">
+  </div>
+
+  <div class="form-group">
+    <label>Recibido por</label>
+    <input type="text" placeholder="Nombre del tecnico que recibe">
+  </div>
+
+  <div class="form-group">
+    <label>Entregado por</label>
+    <input type="text" placeholder="Nombre del técnico que hace la entrega">
+  </div>
+
+  <div class="form-group">
+    <label>Notas</label>
+    <input type="text" placeholder="Notas de entrega si las hay">
+  </div>
+
+  <div class="form-actions">
+    <button type="button" class="btn-guardar">Guardar</button>
+  </div>
+
+</form>
+
+</div>
+</body>
+</html>

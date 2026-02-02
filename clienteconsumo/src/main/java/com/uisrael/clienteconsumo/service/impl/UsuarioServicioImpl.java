@@ -1,0 +1,31 @@
+package com.uisrael.clienteconsumo.service.impl;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+import org.springframework.web.reactive.function.client.WebClient;
+
+import com.uisrael.clienteconsumo.model.dto.request.UsuarioRequestDTO;
+import com.uisrael.clienteconsumo.model.dto.response.UsuarioResponseDTO;
+import com.uisrael.clienteconsumo.service.IUsuarioServicio;
+
+
+@Service
+public class UsuarioServicioImpl implements IUsuarioServicio{
+	private final WebClient webusuario;
+
+	public UsuarioServicioImpl(WebClient webusuario) {
+		this.webusuario = webusuario;
+	}
+
+	@Override
+	public List<UsuarioResponseDTO> listarUsuario() {
+		return webusuario.get().uri("/usuario").retrieve().bodyToFlux(UsuarioResponseDTO.class).collectList().block();
+	}
+
+	@Override
+	public void crearUsuario(UsuarioRequestDTO dto) {
+		webusuario.post().uri("/usuario").bodyValue(dto).retrieve().toBodilessEntity().block();
+		
+	}
+}

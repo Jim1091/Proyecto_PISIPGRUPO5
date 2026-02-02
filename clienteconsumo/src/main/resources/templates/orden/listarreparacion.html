@@ -1,0 +1,52 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>Reparación</title>
+</head>
+
+<body>
+	<div layout:fragment="espaciopaginas">
+
+		<h2>Reparación</h2>
+
+		<div class="listado-acciones">
+			<a th:href="@{/reparaciones/nuevo}"
+				class="mdc-button mdc-button--raised mdc-button--primary"> Nueva
+				Reparación </a>
+		</div>
+
+		<div class="mdc-data-table" style="width: 100%;">
+			<table class="mdc-data-table__table">
+				<thead>
+					<tr>
+						<th>Orden</th>
+						<th>Acción realizada</th>
+						<th>Técnico</th>
+						<th>Fecha</th>
+					</tr>
+				</thead>
+
+				<tbody>
+					<tr th:each="reparacion : ${listareparacion}">
+						<td th:text="${reparacion.idAccion}"></td>
+						<td th:text="${reparacion.descripcion}"></td>
+						<td th:text="${reparacion.tecnicoId}"></td>
+						<td th:text="${reparacion.fechaAccion}"></td>
+						<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i
+								class="fa-solid fa-pen-to-square"></i></a> <a href=""
+							class="btn btn-sm btn-danger" title="Eliminar"
+							onclick="return confirm('Seguro que deseas Eliminar?');"> <i
+								class="fa-solid fa-trash"></i></a></td>
+					</tr>
+
+				</tbody>
+			</table>
+		</div>
+
+	</div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+package com.uisrael.proyectoapi.dominio.entidades;
+
+import java.math.BigDecimal;
+
+public final class Material {
+
+	private final int idMaterial;
+	private final String codigoMaterial;
+	private final String nombre;
+	private final String descripcion;
+	private final BigDecimal costoCompra;
+	private final BigDecimal costoVenta;
+	private final Integer stock; // Puede ser null
+	private final boolean estado; //true: activo - false: eliminado
+	private Orden fkOrden;
+	private Proveedor fkProveedor;
+	
+	public Material(int idMaterial, String codigoMaterial, String nombre, String descripcion, BigDecimal costoCompra,
+			BigDecimal costoVenta, Integer stock, boolean estado, Orden fkOrden, Proveedor fkProveedor) {
+		super();
+		this.idMaterial = idMaterial;
+		this.codigoMaterial = codigoMaterial;
+		this.nombre = nombre;
+		this.descripcion = descripcion;
+		this.costoCompra = costoCompra;
+		this.costoVenta = costoVenta;
+		this.stock = stock;
+		this.estado = estado;
+		this.fkOrden = fkOrden;
+		this.fkProveedor = fkProveedor;
+	}
+
+	public Orden getFkOrden() {
+		return fkOrden;
+	}
+
+	public void setFkOrden(Orden fkOrden) {
+		this.fkOrden = fkOrden;
+	}
+
+	public Proveedor getFkProveedor() {
+		return fkProveedor;
+	}
+
+	public void setFkProveedor(Proveedor fkProveedor) {
+		this.fkProveedor = fkProveedor;
+	}
+
+	public int getIdMaterial() {
+		return idMaterial;
+	}
+
+	public String getCodigoMaterial() {
+		return codigoMaterial;
+	}
+
+	public String getNombre() {
+		return nombre;
+	}
+
+	public String getDescripcion() {
+		return descripcion;
+	}
+
+	public BigDecimal getCostoCompra() {
+		return costoCompra;
+	}
+
+	public BigDecimal getCostoVenta() {
+		return costoVenta;
+	}
+
+	public Integer getStock() {
+		return stock;
+	}
+
+	public boolean isEstado() {
+		return estado;
+	}
+
+	@Override
+	public String toString() {
+		return "Material [idMaterial=" + idMaterial + ", codigoMaterial=" + codigoMaterial + ", nombre=" + nombre
+				+ ", descripcion=" + descripcion + ", costoCompra=" + costoCompra + ", costoVenta=" + costoVenta
+				+ ", stock=" + stock + ", estado=" + estado + ", fkOrden=" + fkOrden + ", fkProveedor=" + fkProveedor
+				+ "]";
+	}
+
+}

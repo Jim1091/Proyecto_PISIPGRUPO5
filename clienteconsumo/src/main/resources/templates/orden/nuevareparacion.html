@@ -1,0 +1,49 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>Nueva Reparación</title>
+</head>
+
+<body>
+<div layout:fragment="espaciopaginas">
+
+<h2>Nueva Reparación</h2>
+
+<form class="form-cliente">
+
+  <div class="form-group">
+    <label>Orden</label>
+    <input type="text" placeholder="Ingrese el código de la orden">
+  </div>
+
+  <div class="form-group">
+    <label>Acción realizada</label>
+    <input type="text" placeholder="Describa la reparación realizada">
+  </div>
+
+  <div class="form-group">
+    <label>Técnico</label>
+    <input type="text" placeholder="Ingrese el nombre del técnico">
+  </div>
+  <div class="form-group">
+    <label>Observación</label>
+    <input type="text" placeholder="Ingrese observaciones adicionales">
+  </div>  
+  <div class="form-group">
+    <label>Acciones</label>
+    <input type="text" placeholder="Ingrese observaciones adicionales">
+  </div>  
+
+  <div class="form-actions">
+    <button type="button" class="btn-guardar">Guardar</button>
+  </div>
+
+</form>
+
+</div>
+</body>
+</html>
