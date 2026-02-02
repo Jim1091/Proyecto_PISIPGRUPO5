@@ -11,30 +11,40 @@
 <body>
 <div layout:fragment="espaciopaginas">
 
-<h2>Nuevo Diagnóstico</h2>
+  <h2>Ingreso de Diagnóstico</h2>
 
-<form class="form-cliente">
+  <form class="form-cliente">
 
-  <div class="form-group">
-    <label>Orden</label>
-    <input type="text" placeholder="Ingrese el código de la orden">
-  </div>
+    <div class="form-group">
+      <label>Técnico</label>
+      <input type="number" placeholder="Ingrese el ID del técnico">
+    </div>
 
-  <div class="form-group">
-    <label>Diagnóstico</label>
-    <input type="text" placeholder="Describa el diagnóstico">
-  </div>
+    <div class="form-group">
+      <label>Estado</label>
+      <input type="number" placeholder="Ingrese el ID del estado">
+    </div>
 
-  <div class="form-group">
-    <label>Observaciones</label>
-    <input type="text" placeholder="Ingrese observaciones">
-  </div>
+    <div class="form-group">
+      <label>Diagnóstico</label>
+      <input type="text" placeholder="Ingrese el diagnóstico">
+    </div>
 
-  <div class="form-actions">
-    <button type="button" class="btn-guardar">Guardar</button>
-  </div>
+    <div class="form-group">
+      <label>Observaciones</label>
+      <input type="text" placeholder="Ingrese observaciones">
+    </div>
 
-</form>
+    <div class="form-group">
+      <label>Creado por</label>
+      <input type="number" placeholder="ID del usuario creador">
+    </div>
+
+    <div class="form-actions">
+      <button type="button" class="btn-guardar">Guardar</button>
+    </div>
+
+  </form>
 
 </div>
 </body>

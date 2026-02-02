@@ -1,7 +1,7 @@
 <!doctype html>
 <html xmlns:th="http://www.thymeleaf.org"
-      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
-      layout:decorate="/plantilla/plantillaui">
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorate="/plantilla/plantillaui">
 
 <head>
 <meta charset="utf-8">
@@ -9,41 +9,45 @@
 </head>
 
 <body>
-<div layout:fragment="espaciopaginas">
+	<div layout:fragment="espaciopaginas">
 
-  <h2>Entregas</h2>
+		<h2>Entregas</h2>
 
-  <div class="listado-acciones">
-    <a th:href="@{/entregas/nuevo}"
-       class="mdc-button mdc-button--raised mdc-button--primary">
-      Nueva Entrega
-    </a>
-  </div>
+		<div class="listado-acciones">
+			<a th:href="@{/entregas/nuevo}"
+				class="mdc-button mdc-button--raised mdc-button--primary"> Nueva
+				Entrega </a>
+		</div>
 
-  <div class="mdc-data-table" style="width:100%;">
-    <table class="mdc-data-table__table">
-      <thead>
-        <tr>
-          <th>Orden</th>
-          <th>Recibido por</th>
-          <th>Entregado por</th>
-          <th>Fecha entrega</th>
-          <th>Notas</th>
-        </tr>
-      </thead>
+		<div class="mdc-data-table" style="width: 100%;">
+			<table class="mdc-data-table__table">
+				<thead>
+					<tr>
+						<th>Orden</th>
+						<th>Recibido por</th>
+						<th>Entregado por</th>
+						<th>Fecha entrega</th>
+						<th>Notas</th>
+					</tr>
+				</thead>
 
-      <tbody>
-        <tr th:each="entregadato : ${listaentrega}">
-          <td th:text="${entregadato.orden}"></td>
-          <td th:text="${entregadato.recibidoPor}"></td>
-          <td th:text="${entregadato.entregadoPor}"></td>
-          <td th:text="${entregadato.fechaEntrega}"></td>
-          <td th:text="${entregadato.notas}"></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+				<tbody>
+					<tr th:each="entregadato : ${listaentrega}">
+						<td th:text="${entregadato.orden}"></td>
+						<td th:text="${entregadato.recibidoPor}"></td>
+						<td th:text="${entregadato.entregadoPor}"></td>
+						<td th:text="${entregadato.fechaEntrega}"></td>
+						<td th:text="${entregadato.notas}"></td>
+						<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i
+								class="fa-solid fa-pen-to-square"></i></a> <a href=""
+							class="btn btn-sm btn-danger" title="Eliminar"
+							onclick="return confirm('Seguro que deseas Eliminar?');"> <i
+								class="fa-solid fa-trash"></i></a></td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
 
-</div>
+	</div>
 </body>
 </html>

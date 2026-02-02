@@ -1,22 +1,32 @@
 package com.uisrael.clienteconsumo.controller;
 
-	import org.springframework.stereotype.Controller;
-	import org.springframework.web.bind.annotation.GetMapping;
+	import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
 	import org.springframework.web.bind.annotation.RequestMapping;
 
-	@Controller
-	@RequestMapping("/listardiagnosticos") // url
-	public class DiagnosticoController {
+import com.uisrael.clienteconsumo.model.dto.response.DiagnosticoResponseDTO;
+import com.uisrael.clienteconsumo.service.IDiagnosticoServicio;
 
+	@Controller
+	@RequestMapping("/diagnosticos") // 
+	public class DiagnosticoController {
+		   @Autowired
+		    private IDiagnosticoServicio diagnosticoServicio;
 
 	 @GetMapping
-	 public String listar() {
-	 return "/orden/listardiagnostico"; // ruta fisica de la pagina
+	 public String listar(Model model) {
+		 List<DiagnosticoResponseDTO> resultado = diagnosticoServicio.listarDiagnostico();
+	        model.addAttribute("listadiagnostico", resultado);
+	 return "orden/listardiagnostico"; 
 	 }
 		
 	 @GetMapping("/nuevo")
 	 public String crear() {
-	 return "orden/nuevodiagnostico"; // ruta fisica de la pagina
+	 return "orden/nuevodiagnostico"; 
 	 }
 	}
 

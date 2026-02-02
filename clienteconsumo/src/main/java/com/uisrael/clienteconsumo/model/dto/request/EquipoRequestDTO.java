@@ -5,7 +5,6 @@ import lombok.Data;
 @Data
 public class EquipoRequestDTO {
 
-	private int idEquipo;
     private String tipo;
     private String marca;
     private String modelo;

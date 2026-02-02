@@ -1,61 +1,65 @@
 <!doctype html>
 <html xmlns:th="http://www.thymeleaf.org"
-      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
-      layout:decorate="/plantilla/plantillaui">
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorate="/plantilla/plantillaui">
 
 <head>
 <meta charset="utf-8">
-<title>GESTIÓN DE PROVEEDORES</title> 
+<title>GESTIÓN DE PROVEEDORES</title>
 </head>
 
 <body>
-<div layout:fragment="espaciopaginas">
-	
-  <h2>Lista de Proveedores</h2>
+	<div layout:fragment="espaciopaginas">
 
-  <!-- BOTÓN -->
-  <div style="margin-bottom: 20px;">
-    <a th:href="@{/proveedores/nuevo}"
-       class="mdc-button mdc-button--raised mdc-button--primary">
-      Nuevo Proveedor
-    </a>
-  </div>
+		<h2>Lista de Proveedores</h2>
 
-  <!-- TABLA (MISMO FORMATO) -->
-  <div class="mdc-data-table" style="width:100%;">
-    <table class="mdc-data-table__table">
-      <thead>
-        <tr>
-          <th>#</th>
-          <th>Nombre</th>
-          <th>Contacto</th>
-          <th>Apellido</th>
-          <th>Teléfono</th>
-          <th>Correo</th>
-          <th>Notas</th>
-          <th>Fecha de creación</th>
-          <th>Estado</th>	
-        </tr>
-      </thead>
+		<!-- BOTÓN -->
+		<div style="margin-bottom: 20px;">
+			<a th:href="@{/proveedores/nuevo}"
+				class="mdc-button mdc-button--raised mdc-button--primary"> Nuevo
+				Proveedor </a>
+		</div>
 
-      <tbody>
-          <tr th:each="proveedordato : ${listaproveedor}">
-          <td th:text="${proveedordato.idProveedor}">1</td>
-          <td th:text="${proveedordato.proveedor}">Proveedor ABC</td>
-          <td th:text="${proveedordato.nombreContacto}">Juan</td>
-          <td th:text="${proveedordato.apellidoContacto}">Pérez</td>
-          <td th:text="${proveedordato.telefono}">0999999999</td>
-          <td th:text="${proveedordato.correo}">correo@proveedor.com</td>
-          <td th:text="${proveedordato.notas}">Observaciones</td>
-          <td th:text="${proveedordato.creadoEn}">2026-02-01</td>
-          <td th:text="${proveedordato.estado}">true</td>
-        </tr>
+		<!-- TABLA (MISMO FORMATO) -->
+		<div class="mdc-data-table" style="width: 100%;">
+			<table class="mdc-data-table__table">
+				<thead>
+					<tr>
+						<th>#</th>
+						<th>Nombre</th>
+						<th>Contacto</th>
+						<th>Apellido</th>
+						<th>Teléfono</th>
+						<th>Correo</th>
+						<th>Notas</th>
+						<th>Fecha de creación</th>
+						<th>Estado</th>
+					</tr>
+				</thead>
+
+				<tbody>
+					<tr th:each="proveedordato : ${listaproveedor}">
+						<td th:text="${proveedordato.idProveedor}">1</td>
+						<td th:text="${proveedordato.proveedor}">Proveedor ABC</td>
+						<td th:text="${proveedordato.nombreContacto}">Juan</td>
+						<td th:text="${proveedordato.apellidoContacto}">Pérez</td>
+						<td th:text="${proveedordato.telefono}">0999999999</td>
+						<td th:text="${proveedordato.correo}">correo@proveedor.com</td>
+						<td th:text="${proveedordato.notas}">Observaciones</td>
+						<td th:text="${proveedordato.creadoEn}">2026-02-01</td>
+						<td th:text="${proveedordato.estado}">true</td>
+						<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i
+								class="fa-solid fa-pen-to-square"></i></a> <a href=""
+							class="btn btn-sm btn-danger" title="Eliminar"
+							onclick="return confirm('Seguro que deseas Eliminar?');"> <i
+								class="fa-solid fa-trash"></i></a></td>
+					</tr>
 
 
-      </tbody>
-    </table>
-  </div>
+				</tbody>
+			</table>
+		</div>
 
-</div>
+	</div>
 </body>
 </html>

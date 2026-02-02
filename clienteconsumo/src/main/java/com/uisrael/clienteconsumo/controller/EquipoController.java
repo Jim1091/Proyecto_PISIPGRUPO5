@@ -23,7 +23,7 @@ public class EquipoController {
 		
 		List<EquipoResponseDTO> resultado= equipoServicio.listarEquipo();
 		model.addAttribute("listaequipo",resultado);
-		return "/equipo/listarequipo"; 
+		return "equipo/listarequipo"; 
 	}
 	
 	@GetMapping("/nuevo")
