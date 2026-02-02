@@ -23298,4 +23298,31 @@ footer .vertical-divider {
   opacity: 0 !important;
 }
 
+/* Submenú Inventario: que no se vean como botones blancos */
+#inventario-sub-menu .mdc-drawer-link {
+  display: block !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  color: #fff !important;
+  padding: 10px 16px 10px 56px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  text-align: left !important;
+}
 
+/* Quitar cualquier fondo blanco raro del item */
+#inventario-sub-menu .mdc-list-item,
+#inventario-sub-menu .mdc-drawer-item {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Quitar ripple o capas que bloquean el click */
+#inventario-sub-menu .mdc-list-item__ripple,
+#inventario-sub-menu .mdc-drawer-link::before,
+#inventario-sub-menu .mdc-drawer-link::after {
+  background: transparent !important;
+  opacity: 0 !important;
+}
