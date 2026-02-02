@@ -11,15 +11,25 @@
 <body>
 	<div layout:fragment="espaciopaginas">
 
+<<<<<<< HEAD
 		<h2>Lista de Diagnósticos</h2>
+=======
+		<h2>Diagnóstico</h2>
+>>>>>>> branch 'master' of https://github.com/ERIKQUISHPE/Proyecto_PISIPGRUPO5.git
 
+<<<<<<< HEAD
 		<!-- BOTÓN -->
 		<div style="margin-bottom: 20px;">
 			<a th:href="@{/diagnosticos/nuevo}"
+=======
+		<div class="listado-acciones">
+			<a th:href="@{/listardiagnosticos/nuevo}"
+>>>>>>> branch 'master' of https://github.com/ERIKQUISHPE/Proyecto_PISIPGRUPO5.git
 				class="mdc-button mdc-button--raised mdc-button--primary"> Nuevo
 				Diagnóstico </a>
 		</div>
 
+<<<<<<< HEAD
 		<!-- TABLA (MISMO FORMATO) -->
 		<div class="mdc-data-table" style="width: 100%;">
 			<table class="mdc-data-table__table">
@@ -34,7 +44,23 @@
 						<th>Fecha creación</th>
 					</tr>
 				</thead>
+=======
+		<<div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
+                <div class="mdc-card p-0">
+                  <div class="table-responsive">
+                    <table class="table table-hoverable">
+                      <thead>
+							<tr>
+								<th>Orden</th>
+								<th>Técnico</th>
+								<th>Diagnóstico</th>
+								<th>Observaciones</th>
+								<th>Fecha</th>
+							</tr>
+						</thead>
+>>>>>>> branch 'master' of https://github.com/ERIKQUISHPE/Proyecto_PISIPGRUPO5.git
 
+<<<<<<< HEAD
 				<tbody>
 					<tr th:each="diagnosticodato : ${listadiagnostico}">
 						<td th:text="${diagnosticodato.idOrdenInterna}">1</td>
@@ -56,7 +82,25 @@
 				</tbody>
 			</table>
 		</div>
+=======
+						<tbody>
+							<tr>
+								<td>ORD-0001</td>
+								<td>Carlos Pérez</td>
+								<td>No enciende, posible daño en fuente</td>
+								<td>Revisar voltajes</td>
+								<td>25/01/2026</td>
+							</tr>
+>>>>>>> branch 'master' of https://github.com/ERIKQUISHPE/Proyecto_PISIPGRUPO5.git
 
+<<<<<<< HEAD
 	</div>
+=======
+						</tbody>
+					</table>
+				</div>
+
+			</div>
+>>>>>>> branch 'master' of https://github.com/ERIKQUISHPE/Proyecto_PISIPGRUPO5.git
 </body>
 </html>

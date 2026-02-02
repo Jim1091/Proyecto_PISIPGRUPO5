@@ -15,12 +15,17 @@
 
 		<!-- BOTÓN -->
 		<div style="margin-bottom: 20px;">
+<<<<<<< HEAD
 			<a th:href="@{/ordenes/nuevo}"
+=======
+			<a th:href="@{/listarordenes/nuevo}"
+>>>>>>> branch 'master' of https://github.com/ERIKQUISHPE/Proyecto_PISIPGRUPO5.git
 				class="mdc-button mdc-button--raised mdc-button--primary"> Nueva
 				Orden </a>
 		</div>
 
 		<!-- TABLA -->
+<<<<<<< HEAD
 		<div class="mdc-data-table" style="width: 100%;">
 			<table class="mdc-data-table__table">
 				<thead>
@@ -34,7 +39,36 @@
 						<th>Acciones</th>
 					</tr>
 				</thead>
+=======
+		<div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
+			<div class="mdc-card p-0">
+				<div class="table-responsive">
+					<table class="table table-hoverable">
+						<thead>
+							<tr>
+								<th>Código</th>
+								<th>Cliente</th>
+								<th>Prioridad</th>
+								<th>Estado</th>
+								<th>Técnico</th>
+								<th>Fecha ingreso</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>ORD-001</td>
+								<td>Erik Ivan Quishpe</td>
+								<td>Alta</td>
+								<td>En proceso</td>
+								<td>Carlos</td>
+								<td>25/01/2026</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+>>>>>>> branch 'master' of https://github.com/ERIKQUISHPE/Proyecto_PISIPGRUPO5.git
 
+<<<<<<< HEAD
 				<tbody>
 					<tr th:each="ordendato: ${listaorden}">
 						<td th:text="${ordendato.codigoOrden}"></td>
@@ -59,5 +93,8 @@
 		</div>
 
 	</div>
+=======
+			</div>
+>>>>>>> branch 'master' of https://github.com/ERIKQUISHPE/Proyecto_PISIPGRUPO5.git
 </body>
 </html>
