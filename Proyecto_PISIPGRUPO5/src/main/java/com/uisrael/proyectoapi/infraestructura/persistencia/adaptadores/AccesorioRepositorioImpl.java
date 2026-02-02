@@ -29,8 +29,8 @@ public class AccesorioRepositorioImpl implements IAccesorioRepositorio{
 	}
 
 	@Override
-	public Optional<Accesorio> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Accesorio> buscarPorId(int idAccesorio) {
+		return jpaRepositorio.findById(idAccesorio).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class AccesorioRepositorioImpl implements IAccesorioRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idAccesorio) {
+		jpaRepositorio.deleteById(idAccesorio);
 	}
 }

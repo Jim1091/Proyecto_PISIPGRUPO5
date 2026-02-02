@@ -29,8 +29,8 @@ public class MaterialRepositorioImpl implements IMaterialRepositorio{
 	}
 
 	@Override
-	public Optional<Material> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Material> buscarPorId(int idMaterial) {
+		return jpaRepositorio.findById(idMaterial).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class MaterialRepositorioImpl implements IMaterialRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idMaterial) {
+		jpaRepositorio.deleteById(idMaterial);
 	}
 }

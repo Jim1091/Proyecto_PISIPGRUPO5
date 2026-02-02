@@ -7,10 +7,10 @@ import com.uisrael.proyectoapi.dominio.entidades.Prioridad;
 public interface IPrioridadCasoUso {
 Prioridad guardar(Prioridad prioridad);
 	
-	Prioridad buscarPorId(int id);
+	Prioridad buscarPorId(int idPrioridad);
 	
 	List<Prioridad> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idPrioridad);
 
 }

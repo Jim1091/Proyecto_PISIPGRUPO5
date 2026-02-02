@@ -7,9 +7,9 @@ import com.uisrael.proyectoapi.dominio.entidades.OrdenMaterial;
 public interface IOrdenMaterialCasoUso {
 	OrdenMaterial guardar(OrdenMaterial ordenMaterial);
 
-	OrdenMaterial buscarPorId(int id);
+	OrdenMaterial buscarPorId(int idOrdenMaterial);
 
 	List<OrdenMaterial> listarTodos();
 
-	void eliminar(int id);
+	void eliminar(int idOrdenMaterial);
 }

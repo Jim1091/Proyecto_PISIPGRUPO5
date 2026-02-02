@@ -19,8 +19,8 @@ public class EntregaCasoUsoImpl implements IEntregaCasoUso {
 	}
 
 	@Override
-	public Entrega buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Entrega buscarPorId(int idEntrega) {
+		return repositorio.buscarPorId(idEntrega).orElseThrow(() -> new RuntimeException("Entrega no encontrada"));
 	}
 
 	@Override
@@ -29,8 +29,8 @@ public class EntregaCasoUsoImpl implements IEntregaCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idEntrega) {
+		repositorio.eliminar(idEntrega);
 
 	}
 

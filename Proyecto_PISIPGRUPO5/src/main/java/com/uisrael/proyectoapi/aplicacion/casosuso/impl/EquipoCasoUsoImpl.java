@@ -19,19 +19,18 @@ public class EquipoCasoUsoImpl implements IEquipoCasoUso{
 	}
 
 	@Override
-	public Equipo buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Equipo buscarPorId(int idEquipo) {
+		return repositorio.buscarPorId(idEquipo).orElseThrow(() -> new RuntimeException("Equipo no encontrado"));
 	}
 
 	@Override
 	public List<Equipo> listarTodos() {
-		// TODO Auto-generated method stub
-		return null;
+		return repositorio.listarTodos();
 	}
 
 	@Override
-	public void eliminar(int id) {
-		// TODO Auto-generated method stub
+	public void eliminar(int idEquipo) {
+		repositorio.eliminar(idEquipo);
 		
 	}
 

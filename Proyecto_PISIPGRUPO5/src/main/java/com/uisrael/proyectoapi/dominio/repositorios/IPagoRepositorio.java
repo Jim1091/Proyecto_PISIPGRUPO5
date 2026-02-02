@@ -9,9 +9,9 @@ public interface IPagoRepositorio {
 
 	Pago guardar(Pago pago);
 	
-	Optional<Pago> buscarPorId(int id);
+	Optional<Pago> buscarPorId(int idPago);
 	
 	List<Pago> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idPago);
 }

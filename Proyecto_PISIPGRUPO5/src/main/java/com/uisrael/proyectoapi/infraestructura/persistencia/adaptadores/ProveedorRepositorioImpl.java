@@ -29,8 +29,8 @@ public class ProveedorRepositorioImpl implements IProveedorRepositorio{
 	}
 
 	@Override
-	public Optional<Proveedor> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Proveedor> buscarPorId(int idProveedor) {
+		return jpaRepositorio.findById(idProveedor).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class ProveedorRepositorioImpl implements IProveedorRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idProveedor) {
+		jpaRepositorio.deleteById(idProveedor);
 	}
 }

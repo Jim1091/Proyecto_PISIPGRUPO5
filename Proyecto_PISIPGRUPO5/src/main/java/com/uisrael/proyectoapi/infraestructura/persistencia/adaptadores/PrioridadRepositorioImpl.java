@@ -29,8 +29,8 @@ public class PrioridadRepositorioImpl implements IPrioridadRepositorio{
 	}
 
 	@Override
-	public Optional<Prioridad> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Prioridad> buscarPorId(int idPrioridad) {
+		return jpaRepositorio.findById(idPrioridad).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class PrioridadRepositorioImpl implements IPrioridadRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idPrioridad) {
+		jpaRepositorio.deleteById(idPrioridad);
 	}
 }

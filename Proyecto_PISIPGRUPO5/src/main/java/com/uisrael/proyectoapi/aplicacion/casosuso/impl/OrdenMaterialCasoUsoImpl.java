@@ -20,8 +20,8 @@ public class OrdenMaterialCasoUsoImpl implements IOrdenMaterialCasoUso {
 	}
 
 	@Override
-	public OrdenMaterial buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public OrdenMaterial buscarPorId(int idOrdenMaterial) {
+		return repositorio.buscarPorId(idOrdenMaterial).orElseThrow(() -> new RuntimeException("Orden Material no encontrado"));
 	}
 
 	@Override
@@ -30,8 +30,8 @@ public class OrdenMaterialCasoUsoImpl implements IOrdenMaterialCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idOrdenMaterial) {
+		repositorio.eliminar(idOrdenMaterial);
 
 	}
 

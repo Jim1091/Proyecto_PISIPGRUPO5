@@ -19,8 +19,8 @@ public class PagoCasoUsoImpl implements IPagoCasoUso {
 	}
 
 	@Override
-	public Pago buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Pago buscarPorId(int idPago) {
+		return repositorio.buscarPorId(idPago).orElseThrow(() -> new RuntimeException("Pago no encontrado"));
 	}
 
 	@Override
@@ -29,8 +29,8 @@ public class PagoCasoUsoImpl implements IPagoCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idPago) {
+		repositorio.eliminar(idPago);
 
 	}
 

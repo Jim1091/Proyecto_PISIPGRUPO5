@@ -19,8 +19,8 @@ public class EstadoOrdenCasoUsoImpl implements IEstadoOrdenCasoUso{
 	}
 
 	@Override
-	public EstadoOrden buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public EstadoOrden buscarPorId(int idEstadoOrden) {
+		return repositorio.buscarPorId(idEstadoOrden).orElseThrow(() -> new RuntimeException("Estado Orden no encontrada"));
 	}
 
 	@Override
@@ -28,8 +28,8 @@ public class EstadoOrdenCasoUsoImpl implements IEstadoOrdenCasoUso{
 		return repositorio.listarTodos();
 	}
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idEstadoOrden) {
+		repositorio.eliminar(idEstadoOrden);
 		
 	}	
 

@@ -7,10 +7,10 @@ public interface IOrdenCasoUso {
 	
 	Orden guardar(Orden orden);
 	
-	Orden buscarPorId(int id);
+	Orden buscarPorId(int idOrden);
 	
 	List<Orden> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idOrden);
 }
 

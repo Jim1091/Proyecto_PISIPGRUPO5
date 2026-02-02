@@ -19,8 +19,8 @@ public class ProveedorCasoUsoImpl implements IProveedorCasoUso {
 	}
 
 	@Override
-	public Proveedor buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Proveedor buscarPorId(int idProveedor) {
+		return repositorio.buscarPorId(idProveedor).orElseThrow(() -> new RuntimeException("Proveedor no encontrado"));
 	}
 
 	@Override
@@ -29,8 +29,8 @@ public class ProveedorCasoUsoImpl implements IProveedorCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idProveedor) {
+		repositorio.eliminar(idProveedor);
 
 	}
 

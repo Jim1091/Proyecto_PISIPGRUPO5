@@ -19,8 +19,8 @@ public class OrdenCasoUsoImpl implements IOrdenCasoUso {
 	}
 
 	@Override
-	public Orden buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Orden buscarPorId(int idOrden) {
+		return repositorio.buscarPorId(idOrden).orElseThrow(() -> new RuntimeException("Orden no encontrado"));
 	}
 
 	@Override
@@ -29,8 +29,8 @@ public class OrdenCasoUsoImpl implements IOrdenCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idOrden) {
+		repositorio.eliminar(idOrden);
 		
 	}
 }

@@ -7,10 +7,10 @@ import com.uisrael.proyectoapi.dominio.entidades.Usuario;
 public interface IUsuarioCasoUso {
 Usuario guardar(Usuario usuario);
 	
-	Usuario buscarPorId(int id);
+	Usuario buscarPorId(int idUsuario);
 	
 	List<Usuario> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idUsuario);
 
 }

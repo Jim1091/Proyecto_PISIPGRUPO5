@@ -7,10 +7,10 @@ import com.uisrael.proyectoapi.dominio.entidades.Equipo;
 public interface IEquipoCasoUso {
 Equipo guardar(Equipo equipo);
 	
-	Equipo buscarPorId(int id);
+	Equipo buscarPorId(int idEquipo);
 	
 	List<Equipo> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idEquipo);
 
 }

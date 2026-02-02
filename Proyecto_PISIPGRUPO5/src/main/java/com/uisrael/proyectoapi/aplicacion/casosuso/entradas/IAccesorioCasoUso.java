@@ -7,9 +7,9 @@ import com.uisrael.proyectoapi.dominio.entidades.Accesorio;
 public interface IAccesorioCasoUso {
 	Accesorio guardar(Accesorio accesorio);
 
-	Accesorio buscarPorId(int id);
+	Accesorio buscarPorId(int idAccesorio);
 
 	List<Accesorio> listarTodos();
 
-	void eliminar(int id);
+	void eliminar(int idAccesorio);
 }

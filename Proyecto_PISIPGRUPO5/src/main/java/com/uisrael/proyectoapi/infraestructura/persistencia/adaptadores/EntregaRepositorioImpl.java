@@ -29,8 +29,8 @@ public class EntregaRepositorioImpl implements IEntregaRepositorio{
 	}
 
 	@Override
-	public Optional<Entrega> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Entrega> buscarPorId(int idEntrega) {
+		return jpaRepositorio.findById(idEntrega).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class EntregaRepositorioImpl implements IEntregaRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idEntrega) {
+		jpaRepositorio.deleteById(idEntrega);
 	}
 }

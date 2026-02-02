@@ -9,9 +9,9 @@ public interface IOrdenInternaRepositorio {
 
 	OrdenInterna guardar(OrdenInterna ordenInterna);
 	
-	Optional<OrdenInterna> buscarPorId(int id);
+	Optional<OrdenInterna> buscarPorId(int idOrdenInterna);
 	
 	List<OrdenInterna> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idOrdenInterna);
 }

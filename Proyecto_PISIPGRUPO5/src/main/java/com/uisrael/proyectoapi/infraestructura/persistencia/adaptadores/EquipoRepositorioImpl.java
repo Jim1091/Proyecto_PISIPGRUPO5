@@ -29,8 +29,8 @@ public class EquipoRepositorioImpl implements IEquipoRepositorio{
 	}
 
 	@Override
-	public Optional<Equipo> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Equipo> buscarPorId(int idEquipo) {
+		return jpaRepositorio.findById(idEquipo).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class EquipoRepositorioImpl implements IEquipoRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idEquipo) {
+		jpaRepositorio.deleteById(idEquipo);
 	}
 }

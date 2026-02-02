@@ -8,10 +8,10 @@ public interface IClienteCasoUso {
 
 Cliente guardar(Cliente cliente);
 	
-	Cliente buscarPorId(int id);
+	Cliente buscarPorId(int idCliente);
 	
 	List<Cliente> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idCliente);
 }
 

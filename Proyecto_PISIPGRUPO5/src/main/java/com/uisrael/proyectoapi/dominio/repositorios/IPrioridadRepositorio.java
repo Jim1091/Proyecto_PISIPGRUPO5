@@ -9,9 +9,9 @@ public interface IPrioridadRepositorio {
 
 	Prioridad guardar(Prioridad prioridad);
 	
-	Optional<Prioridad> buscarPorId(int id);
+	Optional<Prioridad> buscarPorId(int idPrioridad);
 	
 	List<Prioridad> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idPrioridad);
 }

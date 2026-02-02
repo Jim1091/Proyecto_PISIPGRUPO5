@@ -7,10 +7,10 @@ import com.uisrael.proyectoapi.dominio.entidades.Entrega;
 public interface IEntregaCasoUso {
 Entrega guardar(Entrega entrega);
 	
-	Entrega buscarPorId(int id);
+	Entrega buscarPorId(int idEntrega);
 	
 	List<Entrega> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idEntrega);
 
 }

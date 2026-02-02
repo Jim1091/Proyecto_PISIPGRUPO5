@@ -9,9 +9,9 @@ public interface IProveedorRepositorio {
 
 	Proveedor guardar(Proveedor proveedor);
 	
-	Optional<Proveedor> buscarPorId(int id);
+	Optional<Proveedor> buscarPorId(int idProveedor);
 	
 	List<Proveedor> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idProveedor);
 }
