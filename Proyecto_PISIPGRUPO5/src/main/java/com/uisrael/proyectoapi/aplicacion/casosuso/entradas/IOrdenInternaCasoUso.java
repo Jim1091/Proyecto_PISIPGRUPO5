@@ -7,10 +7,10 @@ import com.uisrael.proyectoapi.dominio.entidades.OrdenInterna;
 public interface IOrdenInternaCasoUso {
 OrdenInterna guardar(OrdenInterna ordenInterna);
 	
-	OrdenInterna buscarPorId(int id);
+	OrdenInterna buscarPorId(int idOrdenInterna);
 	
 	List<OrdenInterna> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idOrdenInterna);
 
 }

@@ -29,8 +29,8 @@ public class AccionReparacionRepositorioImpl implements IAccionReparacionReposit
 	}
 
 	@Override
-	public Optional<AccionReparacion> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<AccionReparacion> buscarPorId(int idAcionReparacion) {
+		return jpaRepositorio.findById(idAcionReparacion).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class AccionReparacionRepositorioImpl implements IAccionReparacionReposit
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idAcionReparacion) {
+		jpaRepositorio.deleteById(idAcionReparacion);
 	}
 }

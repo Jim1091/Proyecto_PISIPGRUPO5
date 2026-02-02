@@ -29,8 +29,8 @@ public class OrdenRepositorioImpl implements IOrdenRepositorio{
 	}
 
 	@Override
-	public Optional<Orden> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Orden> buscarPorId(int idOrden) {
+		return jpaRepositorio.findById(idOrden).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class OrdenRepositorioImpl implements IOrdenRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idOrden) {
+		jpaRepositorio.deleteById(idOrden);
 	}
 }

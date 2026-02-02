@@ -19,8 +19,8 @@ public class MaterialCasoUsoImpl implements IMaterialCasoUso {
 	}
 
 	@Override
-	public Material buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Material buscarPorId(int idMaterial) {
+		return repositorio.buscarPorId(idMaterial).orElseThrow(() -> new RuntimeException("Material no encontrado"));
 	}
 
 	@Override
@@ -29,8 +29,8 @@ public class MaterialCasoUsoImpl implements IMaterialCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idMaterial) {
+		repositorio.eliminar(idMaterial);
 
 	}
 

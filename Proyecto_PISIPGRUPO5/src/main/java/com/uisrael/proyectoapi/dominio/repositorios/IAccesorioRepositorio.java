@@ -9,11 +9,11 @@ public interface IAccesorioRepositorio {
 
 	Accesorio guardar(Accesorio accesorio);
 	
-	Optional<Accesorio> buscarPorId(int id);
+	Optional<Accesorio> buscarPorId(int idAccesorio);
 	
 	List<Accesorio> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idAccesorio);
 }
 
 

@@ -20,8 +20,8 @@ public class OrdenInternaCasoUsoImpl implements IOrdenInternaCasoUso {
 	}
 
 	@Override
-	public OrdenInterna buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public OrdenInterna buscarPorId(int idOrdenInterna) {
+		return repositorio.buscarPorId(idOrdenInterna).orElseThrow(() -> new RuntimeException("Orden Interna no encontrado"));
 	}
 
 	@Override
@@ -30,8 +30,8 @@ public class OrdenInternaCasoUsoImpl implements IOrdenInternaCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idOrdenInterna) {
+		repositorio.eliminar(idOrdenInterna);
 
 	}
 

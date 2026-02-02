@@ -16,44 +16,43 @@
 
         <!-- BOTÓN PARA NUEVO EQUIPO -->
         <div style="margin-bottom: 20px;">
-            <a th:href="@{/listarequipos/nuevo}"
+            <a th:href="@{/equipos/nuevo}"
                class="mdc-button mdc-button--raised mdc-button--primary">
                Nuevo Equipo
             </a>
         </div>
 
-        <!-- TABLA -->
-        <div class="mdc-data-table" style="width:100%;">
-            <table class="mdc-data-table__table">
-                <thead>
-                    <tr>
-                        <th>Tipo</th>
-                        <th>Marca</th>
-                        <th>Modelo</th>
-                        <th>SN</th>
-                        <th>Estado</th>
-                        <th>Observaciones</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <!-- Ejemplo estático -->
-                    <tr>
-                        <td>Laptop</td>
-                        <td>Hp</td>
-                        <td>SM-354</td>
-                        <td>435678567M34</td>
-                        <td>Bueno</td>
-                        <td>Pantalla con golpe</td>
-                    </tr>
-                    <tr>
-                        <td>PC</td>
-                        <td>Dell</td>
-                        <td>Optiplex 7070</td>
-                        <td>DL7070X123</td>
-                        <td>Regular</td>
-                        <td>Falla en el ventilador</td>
-                    </tr>
-                </tbody>
+        <!-- TABLA (MISMA ESTRUCTURA) -->
+  <div class="mdc-data-table" style="width:100%; text-align: center;">
+    <table class="mdc-data-table__table">
+      <thead>
+        <tr>
+          <th>Id</th>
+          <th>Tipo</th>
+          <th>Marca</th>
+          <th>Modelo</th>
+          <th>Serial</th>
+          <th>Estado del Equipo</th>
+          <th>Observaciones</th>
+          <th></th>
+        </tr>
+      </thead>
+      
+       <tbody>
+       	 <tr th:each="equipodato: ${listaequipo}">
+			<td th:text="${equipodato.idEquipo}"></td>
+			<td th:text="${equipodato.tipo}"></td>
+			<td th:text="${equipodato.marca}"></td>
+			<td th:text="${equipodato.modelo}"></td>
+			<td th:text="${equipodato.serial}"></td>
+			<td th:text="${equipodato.estadoEquipo}"></td>
+			<td th:text="${equipodato.observaciones}"></td>
+			<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i class="fa-solid fa-pen-to-square"></i></a>
+			<a href="" class="btn btn-sm btn-danger" title="Eliminar" onclick="return confirm('Seguro que deseas Eliminar?');">
+			<i class="fa-solid fa-trash"></i></a>
+			</td>
+		</tr>
+      </tbody>
             </table>
         </div>
 

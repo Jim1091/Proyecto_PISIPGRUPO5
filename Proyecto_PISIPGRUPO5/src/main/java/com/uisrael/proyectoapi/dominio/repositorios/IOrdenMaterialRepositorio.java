@@ -9,9 +9,9 @@ public interface IOrdenMaterialRepositorio {
 
 	OrdenMaterial guardar(OrdenMaterial ordenMaterial);
 	
-	Optional<OrdenMaterial> buscarPorId(int id);
+	Optional<OrdenMaterial> buscarPorId(int idOrdenMaterial);
 	
 	List<OrdenMaterial> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idOrdenMaterial);
 }

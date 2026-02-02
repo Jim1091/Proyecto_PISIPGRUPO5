@@ -7,10 +7,10 @@ import com.uisrael.proyectoapi.dominio.entidades.AccionReparacion;
 public interface IAccionReparacionCasoUso {
 AccionReparacion guardar(AccionReparacion accionReparacion);
 	
-	AccionReparacion buscarPorId(int id);
+	AccionReparacion buscarPorId(int idAccionReparacion);
 	
 	List<AccionReparacion> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idAccionReparacion);
 
 }

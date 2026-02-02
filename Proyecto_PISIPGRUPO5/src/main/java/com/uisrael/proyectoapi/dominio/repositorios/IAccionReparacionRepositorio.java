@@ -9,9 +9,9 @@ public interface IAccionReparacionRepositorio {
 
 	AccionReparacion guardar(AccionReparacion accionReparacion);
 	
-	Optional<AccionReparacion> buscarPorId(int id);
+	Optional<AccionReparacion> buscarPorId(int idAccionReparacion);
 	
 	List<AccionReparacion> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idAccionReparacion);
 }

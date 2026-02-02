@@ -19,8 +19,8 @@ public class AccionReparacionCasoUsoImpl implements IAccionReparacionCasoUso {
 	}
 
 	@Override
-	public AccionReparacion buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public AccionReparacion buscarPorId(int idAccionReparacion) {
+		return repositorio.buscarPorId(idAccionReparacion).orElseThrow(() -> new RuntimeException("Accion Reparacion no encontrada"));
 	}
 
 	@Override
@@ -29,8 +29,8 @@ public class AccionReparacionCasoUsoImpl implements IAccionReparacionCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idAccionReparacion) {
+		repositorio.eliminar(idAccionReparacion);
 
 	}
 

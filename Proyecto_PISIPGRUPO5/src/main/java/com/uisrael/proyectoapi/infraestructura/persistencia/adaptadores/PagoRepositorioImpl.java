@@ -29,8 +29,8 @@ public class PagoRepositorioImpl implements IPagoRepositorio{
 	}
 
 	@Override
-	public Optional<Pago> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Pago> buscarPorId(int idPago) {
+		return jpaRepositorio.findById(idPago).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class PagoRepositorioImpl implements IPagoRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idPago) {
+		jpaRepositorio.deleteById(idPago);
 	}
 }

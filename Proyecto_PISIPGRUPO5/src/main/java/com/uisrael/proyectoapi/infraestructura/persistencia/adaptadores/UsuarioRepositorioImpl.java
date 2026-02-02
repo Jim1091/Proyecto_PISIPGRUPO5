@@ -29,8 +29,8 @@ public class UsuarioRepositorioImpl implements IUsuarioRepositorio{
 	}
 
 	@Override
-	public Optional<Usuario> buscarPorId(int id) {
-		return jpaRepositorio.findById(id).map(entityMapper::toDomain);
+	public Optional<Usuario> buscarPorId(int idUsuario) {
+		return jpaRepositorio.findById(idUsuario).map(entityMapper::toDomain);
 	}
 
 	@Override
@@ -39,7 +39,7 @@ public class UsuarioRepositorioImpl implements IUsuarioRepositorio{
 	}
 
 	@Override
-	public void eliminar(int id) {
-		jpaRepositorio.deleteById(id);
+	public void eliminar(int idUsuario) {
+		jpaRepositorio.deleteById(idUsuario);
 	}
 }

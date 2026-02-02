@@ -9,9 +9,9 @@ public interface IEntregaRepositorio {
 
 	Entrega guardar(Entrega entrega);
 	
-	Optional<Entrega> buscarPorId(int id);
+	Optional<Entrega> buscarPorId(int idEntrega);
 	
 	List<Entrega> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idEntrega);
 }

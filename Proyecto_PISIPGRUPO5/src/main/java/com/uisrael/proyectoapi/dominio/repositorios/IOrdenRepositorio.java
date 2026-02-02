@@ -9,9 +9,9 @@ public interface IOrdenRepositorio {
 
 	Orden guardar(Orden orden);
 	
-	Optional<Orden> buscarPorId(int id);
+	Optional<Orden> buscarPorId(int idOrden);
 	
 	List<Orden> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idOrden);
 }

@@ -7,9 +7,9 @@ import com.uisrael.proyectoapi.dominio.entidades.Pago;
 public interface IPagoCasoUso {
 	Pago guardar(Pago pago);
 
-	Pago buscarPorId(int id);
+	Pago buscarPorId(int idPago);
 
 	List<Pago> listarTodos();
 
-	void eliminar(int id);
+	void eliminar(int idPago);
 }

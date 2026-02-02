@@ -7,10 +7,10 @@ import com.uisrael.proyectoapi.dominio.entidades.EstadoOrden;
 public interface IEstadoOrdenCasoUso {
 EstadoOrden guardar(EstadoOrden estadoOrden);
 	
-	EstadoOrden buscarPorId(int id);
+	EstadoOrden buscarPorId(int idEstadoOrden);
 	
 	List<EstadoOrden> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idEstadoOrden);
 
 }

@@ -19,8 +19,8 @@ public class UsuarioCasoUsoImpl implements IUsuarioCasoUso {
 	}
 
 	@Override
-	public Usuario buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Usuario buscarPorId(int idUsuario) {
+		return repositorio.buscarPorId(idUsuario).orElseThrow(() -> new RuntimeException("Usuario no encontrado"));
 	}
 
 	@Override
@@ -29,8 +29,8 @@ public class UsuarioCasoUsoImpl implements IUsuarioCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idUsuario) {
+		repositorio.eliminar(idUsuario);
 
 	}
 

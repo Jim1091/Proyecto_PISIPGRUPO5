@@ -7,10 +7,10 @@ import com.uisrael.proyectoapi.dominio.entidades.Material;
 public interface IMaterialCasoUso {
 	Material guardar(Material material);
 
-	Material buscarPorId(int id);
+	Material buscarPorId(int idMaterial);
 
 	List<Material> listarTodos();
 
-	void eliminar(int id);
+	void eliminar(int idMaterial);
 
 }

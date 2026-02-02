@@ -9,9 +9,9 @@ public interface IEstadoOrdenRepositorio {
 
 	EstadoOrden guardar(EstadoOrden estadoOrden);
 	
-	Optional<EstadoOrden> buscarPorId(int id);
+	Optional<EstadoOrden> buscarPorId(int idEstadoOrden);
 	
 	List<EstadoOrden> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idEstadoOrden);
 }

@@ -9,9 +9,9 @@ public interface IEquipoRepositorio {
 
 	Equipo guardar(Equipo equipo);
 	
-	Optional<Equipo> buscarPorId(int id);
+	Optional<Equipo> buscarPorId(int idEquipo);
 	
 	List<Equipo> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idEquipo);
 }

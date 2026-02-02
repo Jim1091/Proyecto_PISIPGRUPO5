@@ -9,9 +9,9 @@ public interface IClienteRepositorio {
 
 	Cliente guardar(Cliente cliente);
 	
-	Optional<Cliente> buscarPorId(int id);
+	Optional<Cliente> buscarPorId(int idCliente);
 	
 	List<Cliente> listarTodos();
 	
-	void eliminar(int id);
+	void eliminar(int idCliente);
 }

@@ -19,8 +19,8 @@ public class PrioridadCasoUsoImpl implements IPrioridadCasoUso {
 	}
 
 	@Override
-	public Prioridad buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Prioridad buscarPorId(int idPrioridad) {
+		return repositorio.buscarPorId(idPrioridad).orElseThrow(() -> new RuntimeException("Prioridad no encontrada"));
 	}
 
 	@Override
@@ -29,8 +29,8 @@ public class PrioridadCasoUsoImpl implements IPrioridadCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idPrioridad) {
+		repositorio.eliminar(idPrioridad);
 
 	}
 

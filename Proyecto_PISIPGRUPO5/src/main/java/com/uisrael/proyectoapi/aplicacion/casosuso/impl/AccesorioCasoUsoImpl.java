@@ -20,8 +20,8 @@ public class AccesorioCasoUsoImpl implements IAccesorioCasoUso {
 	}
 
 	@Override
-	public Accesorio buscarPorId(int id) {
-		return repositorio.buscarPorId(id).orElseThrow(() -> new RuntimeException("Cliente no encontrado"));
+	public Accesorio buscarPorId(int idAccesorio) {
+		return repositorio.buscarPorId(idAccesorio).orElseThrow(() -> new RuntimeException("Accesorio no encontrado"));
 	}
 
 	@Override
@@ -30,8 +30,8 @@ public class AccesorioCasoUsoImpl implements IAccesorioCasoUso {
 	}
 
 	@Override
-	public void eliminar(int id) {
-		repositorio.eliminar(id);
+	public void eliminar(int idAccesorio) {
+		repositorio.eliminar(idAccesorio);
 
 	}
 
