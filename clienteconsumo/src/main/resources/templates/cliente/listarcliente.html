@@ -8,22 +8,22 @@
 <meta charset="utf-8">
 <title>GESTION DE CLIENTES</title>
 </head>
+
+		<link rel="stylesheet" href="../../../assets/css/tabla.css">
 <body>
 	<div layout:fragment="espaciopaginas">
 
-		<h2>Lista de Cliente</h2>
+		<h2>Lista de Clientes</h2>
 
 		<!-- BOTÓN -->
 		<div style="margin-bottom: 20px;">
 			<a th:href="@{/clientes/nuevo}"
-				class="mdc-button mdc-button--raised mdc-button--primary"> Nuevo
-				Cliente </a>
+				class="mdc-button mdc-button--raised mdc-button--primary"> Nuevo Cliente </a>
 		</div>
 
 		<!-- TABLA -->	
 			<div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
                 <div class="mdc-card p-0">
-                  <h6 class="card-title card-padding pb-0">Hoverable Table</h6>
                   <div class="table-responsive">
                     <table class="table table-hoverable">
                       <thead>

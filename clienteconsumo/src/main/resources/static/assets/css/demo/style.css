@@ -23326,3 +23326,14 @@ footer .vertical-divider {
   background: transparent !important;
   opacity: 0 !important;
 }
+
+/* Submenú Equipos: que no se vean como botones blancos */
+/* Link de Equipos sin fondo ni ripple */
+.mdc-drawer-link.no-fondo,
+.mdc-drawer-link.no-fondo::before,
+.mdc-drawer-link.no-fondo::after,
+.mdc-list-item__ripple {
+  background: transparent !important;
+  box-shadow: none !important;
+  opacity: 0 !important;
+}
