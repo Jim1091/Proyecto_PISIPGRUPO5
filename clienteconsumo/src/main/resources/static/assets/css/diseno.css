@@ -1,0 +1,431 @@
+/*DISEÑO PERSONALIZADO*/
+
+/* TABLAS */
+
+.table-dark-mdc .mdc-data-table__header-row,
+.table-dark-mdc .mdc-data-table__header-cell{
+  background-color: #A59D95 !important;
+  color: #1c243c !important;
+}
+.table-dark-mdc{
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  overflow: hidden; /* para que el header no se salga de las esquinas */
+  background: #fff;
+}
+.table-dark-mdc .mdc-data-table__cell,
+.table-dark-mdc .mdc-data-table__header-cell{
+  border-right: 1px solid #e6e6e6;
+}
+.table-dark-mdc .mdc-data-table__cell:last-child,
+.table-dark-mdc .mdc-data-table__header-cell:last-child{
+  border-right: none;
+}
+.table-dark-mdc .mdc-data-table__row{
+  border-bottom: 1px solid #e6e6e6;
+}
+.table-dark-mdc .mdc-data-table__row:last-child{
+  border-bottom: none;
+}
+.table-dark-mdc .mdc-data-table__header-row{
+  border-bottom: 1px solid #cfcfcf;
+}
+.table-dark-mdc .mdc-data-table__row:hover{
+  background: #fafafa;
+}
+.table-dark-mdc{
+  margin-top: 38px !important;
+}
+
+
+/* TOP BAR */
+
+.mdc-top-app-bar{
+  background-color: #f5a623 !important;
+  color: #ffffff !important;
+}
+
+/* titulo */
+.mdc-top-app-bar__title{
+  color: #1c243c !important;
+  font-weight: 600;
+}
+
+
+/* ICONOS TOP BAR */
+
+.mdc-top-app-bar .material-icons,
+.mdc-top-app-bar i{
+  color: #ffffff !important;
+}
+
+
+/* BUSCADOR TOP BAR */
+
+.mdc-top-app-bar .mdc-text-field{
+  background-color: rgba(255,255,255,0.25);
+  border-radius: 20px;
+}
+
+/* texto */
+.mdc-top-app-bar .mdc-text-field__input,
+.mdc-top-app-bar .mdc-floating-label{
+  color: #000 !important;
+}
+
+/* placeholder */
+.mdc-top-app-bar input::placeholder{
+  color: rgba(255,255,255,0.85);
+}
+
+
+/* SIDEBAR */
+
+.mdc-drawer{
+  background: #5a464c !important;
+}
+
+.mdc-drawer .mdc-drawer__content{
+  background: transparent !important;
+  padding-top: 8px;
+}
+
+
+/* ITEMS SIDEBAR */
+
+.mdc-drawer .mdc-drawer-item{
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.mdc-drawer .mdc-drawer-item:last-child{
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+/* enlaces */
+.mdc-drawer .mdc-drawer-link{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 16px;
+  color: #cfd6dd !important;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* iconos */
+.mdc-drawer .mdc-drawer-link .material-icons,
+.mdc-drawer .mdc-drawer-link i{
+  color: #9aa4ad !important;
+  font-size: 20px;
+}
+
+
+/* HOVER Y ACTIVO */
+
+.mdc-drawer .mdc-drawer-link:hover{
+  background: rgba(255,255,255,0.06) !important;
+  color: #ffffff !important;
+}
+
+.mdc-drawer .mdc-drawer-link:hover .material-icons,
+.mdc-drawer .mdc-drawer-link:hover i{
+  color: #ffffff !important;
+}
+
+/* activo */
+.mdc-drawer .mdc-drawer-item--active .mdc-drawer-link{
+  background: rgba(76, 175, 80, 0.12) !important;
+  color: #4caf50 !important;
+  font-weight: 600;
+}
+
+.mdc-drawer .mdc-drawer-item--active .mdc-drawer-link .material-icons,
+.mdc-drawer .mdc-drawer-item--active .mdc-drawer-link i{
+  color: #4caf50 !important;
+}
+
+
+/* SUBMENÚ */
+
+.mdc-drawer .mdc-drawer-submenu{
+  padding-left: 14px !important;
+  border-left: 2px solid rgba(255,255,255,0.08);
+  margin-left: 14px;
+}
+
+/* enlaces submenu */
+.mdc-drawer .mdc-drawer-submenu .mdc-drawer-link{
+  height: 40px;
+  color: #b8c0c8 !important;
+}
+
+
+/* HEADER USUARIOS */
+
+.header-usuarios{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+
+/* BOTÓN NARANJA */
+
+.btn-centronet{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #f5a623;
+  color: #000;
+  font-weight: 700;
+  text-decoration: none;
+  width: fit-content;
+  box-shadow: 0 6px 14px rgba(0,0,0,.15);
+}
+
+/* icono botón */
+.btn-centronet i{
+  font-size: 16px;
+}
+
+/* hover */
+.btn-centronet:hover{
+  filter: brightness(.95);
+  transform: translateY(-1px);
+}
+
+/* LOGO SIDEBAR */
+.mdc-drawer__header .logo-img{
+  max-width: 200px;   /* controla el ancho */
+  max-height: 60px;   /* controla la altura */
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto;     /* centra el logo */
+  object-fit: contain;
+}
+
+
+
+/* SIMBOLOS */
+
+.material-symbols-outlined{
+  font-size: 20px;
+  line-height: 1;
+  vertical-align: middle;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* PANEL PARA FORMULARIOS */
+
+.form-cliente{
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* panel externo */
+.form-cliente{
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 14px rgba(0,0,0,.06);
+}
+
+/* filo interno */
+.form-cliente::before{
+  content: "";
+  display: block;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+/* evita que el pseudo elemento rompa el layout */
+.form-cliente > *{
+  position: relative;
+}
+
+/* grupos */
+.form-cliente .form-group{
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+/* responsive */
+@media (max-width: 900px){
+  .form-cliente .form-group{
+    grid-template-columns: 1fr;
+  }
+}
+
+/* labels alineados */
+.form-cliente label{
+  font-weight: 700;
+  color: #1c243c;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* inputs */
+.form-cliente input,
+.form-cliente select,
+.form-cliente textarea{
+  height: 42px;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 10px 12px;
+  outline: none;
+  background: #fff;
+  width: 100%;
+  transition: border .15s ease, box-shadow .15s ease;
+}
+
+.form-cliente textarea{
+  height: auto;
+  min-height: 90px;
+}
+
+.form-cliente input:focus,
+.form-cliente select:focus,
+.form-cliente textarea:focus{
+  border-color: #f5a623;
+  box-shadow: 0 0 0 3px rgba(245,166,35,.20);
+}
+
+/* acciones */
+.form-cliente .form-actions{
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+.page-wrapper,
+.content-wrapper {
+  background: #ffffff;
+}
+/* ================================
+   FORMULARIO BASE CENTRONET
+   ================================ */
+
+.form-centronet{
+  max-width: 1180px;
+  margin: 26px auto;
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,.12);
+  border-radius: 16px;
+  padding: 34px 38px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.12);
+  position: relative;
+}
+
+/* filo interno elegante */
+.form-centronet::after{
+  content: "";
+  position: absolute;
+  inset: 16px;
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+/* estructura label + input */
+.form-centronet .form-group{
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(0,0,0,.07);
+}
+
+.form-centronet .form-group:last-child{
+  border-bottom: none;
+}
+
+/* labels */
+.form-centronet label{
+  font-weight: 700;
+  color: #1c243c;
+  font-size: 14px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* inputs */
+.form-centronet input,
+.form-centronet select,
+.form-centronet textarea{
+  width: 100%;
+  height: 48px;
+  border: 1px solid rgba(0,0,0,.18);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #fff;
+  transition: border .15s ease, box-shadow .15s ease;
+  font-size: 14px;
+}
+
+.form-centronet textarea{
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* focus */
+.form-centronet input:focus,
+.form-centronet select:focus,
+.form-centronet textarea:focus{
+  outline: none;
+  border-color: #f5a623;
+  box-shadow: 0 0 0 4px rgba(245,166,35,.22);
+}
+
+/* acciones */
+.form-centronet .form-actions{
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 26px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(0,0,0,.10);
+}
+
+/* botones secundarios */
+.form-centronet .btn-outline{
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,.25);
+  background: transparent;
+  font-weight: 600;
+  text-decoration: none;
+  color: #1c243c;
+}
+
+/* responsive */
+@media (max-width: 900px){
+  .form-centronet{
+    padding: 22px 20px;
+  }
+
+  .form-centronet::after{
+    inset: 12px;
+  }
+
+  .form-centronet .form-group{
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .form-centronet label{
+    white-space: normal;
+  }
+}
+
