@@ -5,9 +5,10 @@ import java.util.List;
 import com.uisrael.proyectoapi.dominio.entidades.Equipo;
 
 public interface IEquipoCasoUso {
-Equipo guardar(Equipo equipo);
 	
-	Equipo buscarPorId(int idEquipo);
+	Equipo crear(Equipo equipo);
+	
+	Equipo obtenerPorId(int idEquipo);
 	
 	List<Equipo> listarTodos();
 	

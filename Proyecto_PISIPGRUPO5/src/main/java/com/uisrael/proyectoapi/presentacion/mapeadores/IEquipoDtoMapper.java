@@ -8,6 +8,7 @@ import com.uisrael.proyectoapi.presentacion.dto.response.EquipoResponseDTO;
 
 @Mapper(componentModel = "spring")
 public interface IEquipoDtoMapper {
+	
 	Equipo toDomain(EquipoRequestDTO dto);
 
 	EquipoResponseDTO toResponseDto(Equipo equipo);

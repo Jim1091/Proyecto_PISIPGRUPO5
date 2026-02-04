@@ -5,9 +5,9 @@ import java.util.List;
 import com.uisrael.proyectoapi.dominio.entidades.Orden;
 public interface IOrdenCasoUso {
 	
-	Orden guardar(Orden orden);
+	Orden crear(Orden orden);
 	
-	Orden buscarPorId(int idOrden);
+	Orden obtenerPorId(int idOrden);
 	
 	List<Orden> listarTodos();
 	

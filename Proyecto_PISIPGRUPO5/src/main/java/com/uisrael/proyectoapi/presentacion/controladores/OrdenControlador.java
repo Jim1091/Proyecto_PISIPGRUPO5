@@ -37,6 +37,6 @@ public class OrdenControlador {
 	@PostMapping
 	@ResponseStatus(HttpStatus.CREATED)
 	public OrdenResponseDTO crear(@Valid @RequestBody OrdenRequestDTO request) {
-		return mapper.toResponseDto(ordenCasoUso.guardar(mapper.toDomain(request)));
+		return mapper.toResponseDto(ordenCasoUso.crear(mapper.toDomain(request)));
 	}
 }

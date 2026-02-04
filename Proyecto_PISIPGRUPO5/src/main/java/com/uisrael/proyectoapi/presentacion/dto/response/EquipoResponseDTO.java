@@ -6,9 +6,9 @@ public class EquipoResponseDTO {
     private  String marca;
     private  String modelo;
     private  String serial;
+    private  OrdenResponseDTO fkOrden;
     private  String estadoEquipo;
     private  String observaciones;
-    
 	public int getIdEquipo() {
 		return idEquipo;
 	}
@@ -38,6 +38,12 @@ public class EquipoResponseDTO {
 	}
 	public void setSerial(String serial) {
 		this.serial = serial;
+	}
+	public OrdenResponseDTO getFkOrden() {
+		return fkOrden;
+	}
+	public void setFkOrden(OrdenResponseDTO fkOrden) {
+		this.fkOrden = fkOrden;
 	}
 	public String getEstadoEquipo() {
 		return estadoEquipo;

@@ -14,12 +14,12 @@ public class OrdenCasoUsoImpl implements IOrdenCasoUso {
 	}
 
 	@Override
-	public Orden guardar(Orden orden) {
+	public Orden crear(Orden orden) {
 		return repositorio.guardar(orden);
 	}
 
 	@Override
-	public Orden buscarPorId(int idOrden) {
+	public Orden obtenerPorId(int idOrden) {
 		return repositorio.buscarPorId(idOrden).orElseThrow(() -> new RuntimeException("Orden no encontrado"));
 	}
 

@@ -8,6 +8,7 @@ import lombok.Data;
 @Data
 public class OrdenRequestDTO {
 
+	private int idOrden;
 	private String codigoOrden;
 	private LocalDateTime fechaIngreso;
 	private LocalDateTime fechaSalida;

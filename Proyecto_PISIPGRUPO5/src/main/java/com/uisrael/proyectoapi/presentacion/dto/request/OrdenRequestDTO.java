@@ -10,7 +10,7 @@ import lombok.Data;
 @Data
 public class OrdenRequestDTO {
 
-	// private int idOrdenes; porque trabaja en FJPA
+	private int idOrdenes;
 	@NotBlank
 	private String codigoOrden;
 	

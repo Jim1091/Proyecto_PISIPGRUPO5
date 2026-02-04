@@ -8,7 +8,7 @@ import lombok.Data;
 @Data
 public class ClienteRequestDTO {
 	
-	//private int idCliente; porque trabaja en FJPA
+	private int idCliente; 
 	@NotBlank
 	private String nombre;
 	@NotBlank
