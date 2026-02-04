@@ -13,18 +13,15 @@
 
 		<h2>Lista de Diagnósticos</h2>
 
-		<!-- BOTÓN -->
-		<div style="margin-bottom: 20px;">
-			<a th:href="@{/diagnosticos/nuevo}"
-				class="mdc-button mdc-button--raised mdc-button--primary"> Nuevo
-				Diagnóstico </a>
-		</div>
+		<a th:href="@{/diagnosticos/nuevo}" class="btn-centronet">
+  				<i class="material-symbols-outlined">troubleshoot</i>
+  				Añadir Diagnostico
+			</a>
 
-		<!-- TABLA (MISMO FORMATO) -->
 		<div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
             <div class="mdc-card p-0">
                 <div class="table-responsive">
-                    <table class="table table-hoverable">
+                  <table class="table table-hover table-dark-mdc">
                         <thead>
 					<tr>
 						<th># Orden</th>
@@ -34,6 +31,7 @@
 						<th>Observaciones</th>
 						<th>Creado por</th>
 						<th>Fecha creación</th>
+						<th>Acciones</th>
 					</tr>
 				</thead>
 

@@ -11,7 +11,8 @@
 <body>
 <div layout:fragment="espaciopaginas">
 
-<h2>Ingreso de Proveedor</h2>
+<h2><span class="material-icons">add_circle</span> Añadir Proveedor</h2>
+
 
 <form class="form-centronet">
 
@@ -45,8 +46,14 @@
   </div>
 
   <div class="form-actions">
-    <button type="button" class="btn-guardar">Guardar</button>
-  </div>
+					<button type="submit" class="btn-centronet">
+						<i class="fa fa-save"></i> Guardar
+					</button>
+
+					<a th:href="@{/proveedores}" class="btn-outline"> <i
+						class="fa fa-times"></i> Cancelar
+					</a>
+				</div>
 
 
 </form>

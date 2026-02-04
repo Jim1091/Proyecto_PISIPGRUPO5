@@ -13,18 +13,16 @@
 
         <h2>Lista de Materiales</h2>
 
-        <!-- BOTÓN -->
-        <div style="margin-bottom: 20px;">
-            <a th:href="@{/materiales/nuevo}" class="mdc-button mdc-button--raised mdc-button--primary">
-                Nuevo Material
-            </a>
-        </div>
+        <a th:href="@{/materiales/nuevo}" class="btn-centronet">
+  				<i class="material-symbols-outlined">build</i>
+  				Añadir Material
+			</a>
 
         <!-- TABLA (MISMA ESTRUCTURA) -->
         <div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
             <div class="mdc-card p-0">
                 <div class="table-responsive">
-                    <table class="table table-hoverable">
+                     <table class="table table-hover table-dark-mdc">
                         <thead>
                             <tr style="text-align: center;">
                                 <th>Id</th>
@@ -35,7 +33,7 @@
                                 <th>Costo de venta</th>
                                 <th>Stock</th>
                                 <th>Estado</th>
-                                <th></th>
+                                <th>Acciones</th>
                             </tr>
                         </thead>
 

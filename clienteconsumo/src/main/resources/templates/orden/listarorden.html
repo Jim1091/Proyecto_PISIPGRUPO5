@@ -13,18 +13,17 @@
 
 		<h2>Lista de Órdenes</h2>
 
-		<!-- BOTÓN -->
-		<div style="margin-bottom: 20px;">
-			<a th:href="@{/ordenes/nuevo}"
-				class="mdc-button mdc-button--raised mdc-button--primary"> Nueva
-				Orden </a>
-		</div>
+		<a th:href="@{/ordenes/nuevo}" class="btn-centronet">
+  				<i class="material-symbols-outlined">list_alt_add</i>
+  				Añadir Orden
+			</a>
+
 
 		<!-- TABLA -->
 		<div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
             <div class="mdc-card p-0">
                 <div class="table-responsive">
-                    <table class="table table-hoverable">
+                    <table class="table table-hover table-dark-mdc">
                         <thead>
 					<tr>
 						<th>Código</th>

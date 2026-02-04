@@ -2,10 +2,13 @@
      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
      layout:decorate="~{plantilla/plantillaui}"
      layout:fragment="espaciopaginas">
+<head>
+<meta charset="utf-8">
+<title>Nueva Orden</title>
+</head>
+<h2><span class="material-icons">add_circle</span> Añadir Orden</h2>
 
-  <h2>Ingreso de Orden</h2>
-
-<form class="form-cliente">
+<form class="form-centronet">
 
   <div class="form-group">
     <label>Código Orden</label>
@@ -48,8 +51,12 @@
   </div>
 
   <div class="form-actions">
-    <button type="button" class="btn-guardar">Guardar</button>
-  </div>
+	<button type="submit" class="btn-centronet">
+	<i class="fa fa-save"></i> Guardar
+	</button>
+	<a th:href="@{/ordenes}" class="btn-outline"> <i
+		class="fa fa-times"></i> Cancelar
+	</a>
 
 </form>
 

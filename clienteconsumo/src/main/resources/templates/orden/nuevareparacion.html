@@ -11,9 +11,9 @@
 <body>
 <div layout:fragment="espaciopaginas">
 
-<h2>Nueva Reparación</h2>
+<h2><span class="material-icons">add_circle</span> Añadir Reparación</h2>
 
-<form class="form-cliente">
+<form class="form-centronet">
 
   <div class="form-group">
     <label>Orden</label>
@@ -38,9 +38,14 @@
     <input type="text" placeholder="Ingrese observaciones adicionales">
   </div>  
 
-  <div class="form-actions">
-    <button type="button" class="btn-guardar">Guardar</button>
-  </div>
+ <div class="form-actions">
+	<button type="submit" class="btn-centronet">
+	<i class="fa fa-save"></i> Guardar
+	</button>
+	<a th:href="@{/reparaciones}" class="btn-outline"> <i
+		class="fa fa-times"></i> Cancelar
+	</a>
+</div>
 
 </form>
 

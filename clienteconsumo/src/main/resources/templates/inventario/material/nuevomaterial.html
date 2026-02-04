@@ -11,9 +11,9 @@
 <body>
 <div layout:fragment="espaciopaginas">
 
-<h2>Ingreso de Material</h2>
+<h2><span class="material-icons">add_circle</span> Añadir Material</h2>
 
-<form class="form-cliente">
+<form class="form-centronet">
 
   <div class="form-group">
     <label>Nombre</label>
@@ -45,9 +45,13 @@
     <input type="date">
   </div>
 
-  <div class="form-actions">
-    <button type="button" class="btn-guardar">Guardar</button>
-  </div>
+   <div class="form-actions">
+	<button type="submit" class="btn-centronet">
+	<i class="fa fa-save"></i> Guardar
+	</button>
+	<a th:href="@{/materiales}" class="btn-outline"> <i
+		class="fa fa-times"></i> Cancelar
+	</a>
 
 </form>
 

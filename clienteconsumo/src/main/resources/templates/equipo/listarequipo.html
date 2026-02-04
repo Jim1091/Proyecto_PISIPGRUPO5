@@ -14,18 +14,16 @@
 
         <h2>Lista de Equipos</h2>
 
-        <!-- BOTÓN PARA NUEVO EQUIPO -->
-        <div style="margin-bottom: 20px;">
-            <a th:href="@{/equipos/nuevo}" class="mdc-button mdc-button--raised mdc-button--primary">
-                Nuevo Equipo
-            </a>
-        </div>
+         <a th:href="@{/equipos/nuevo}" class="btn-centronet">
+  			<i class="material-symbols-outlined">devices</i>
+  				Añadir Equipo
+			</a>
 
         <!-- TABLA (MISMA ESTRUCTURA) -->
         <div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
             <div class="mdc-card p-0">
                 <div class="table-responsive">
-                    <table class="table table-hoverable">
+                     <table class="table table-hover table-dark-mdc">
                         <thead>
                             <tr>
                                 <th>Id</th>
@@ -35,7 +33,7 @@
                                 <th>Serial</th>
                                 <th>Estado del Equipo</th>
                                 <th>Observaciones</th>
-                                <th></th>
+                                <th>Acciones</th>
                             </tr>
                         </thead>
 

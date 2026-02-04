@@ -11,9 +11,9 @@
 <body>
 <div layout:fragment="espaciopaginas">
 
-<h2>Nueva Entrega</h2>
+<h2><span class="material-icons">add_circle</span> Añadir Entrega</h2>
 
-<form class="form-cliente">
+<form class="form-centronet">
 
   <div class="form-group">
     <label>Orden</label>
@@ -36,8 +36,14 @@
   </div>
 
   <div class="form-actions">
-    <button type="button" class="btn-guardar">Guardar</button>
-  </div>
+					<button type="submit" class="btn-centronet">
+						<i class="fa fa-save"></i> Guardar
+					</button>
+
+					<a th:href="@{/entregas}" class="btn-outline"> <i
+						class="fa fa-times"></i> Cancelar
+					</a>
+				</div>
 
 </form>
 
