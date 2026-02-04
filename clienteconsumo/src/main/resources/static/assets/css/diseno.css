@@ -380,10 +380,14 @@
   color: #111827;
 }
 
-.content-wrapper h2,
-.content-wrapper .page-title{
-  margin-bottom: 28px;
-  padding-bottom: 16px;
-  border-bottom: 2px solid #e5e7eb;
-  display: block;
+/*QUITAR FONDO GRIS INFERIOR*/
+html, body{
+  background: #ffffff !important;
+}
+
+.body-wrapper,
+.main-wrapper,
+.page-wrapper,
+.content-wrapper{
+  background: #ffffff !important;
 }
