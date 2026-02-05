@@ -7,6 +7,7 @@ import lombok.Data;
 @Data
 public class MaterialRequestDTO {
 
+	private int idMaterial;
 	private String codigoMaterial;
 	private String nombre;
 	private String descripcion;
@@ -14,5 +15,6 @@ public class MaterialRequestDTO {
 	private BigDecimal costoVenta;
 	private Integer stock; // Puede ser null
 	private boolean estado; //true: activo - false: eliminado
+	private ProveedorRequestDTO fkProveedor;
 	
 }

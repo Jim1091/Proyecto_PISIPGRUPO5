@@ -39,11 +39,11 @@ public class EquipoControlador {
 	@PostMapping
 		@ResponseStatus(HttpStatus.CREATED)
 		public EquipoResponseDTO crear(@Valid @RequestBody EquipoRequestDTO request) {
-			return mapper.toResponseDto(equipoCasoUso.crear(mapper.toDomain(request)));
+			return mapper.toResponseDto(equipoCasoUso.guardar(mapper.toDomain(request)));
 	}
 	
 	@GetMapping("buscarId")
 	public EquipoResponseDTO obtenerPorId(int idEquipo) {
-		return mapper.toResponseDto(equipoCasoUso.obtenerPorId(idEquipo));
+		return mapper.toResponseDto(equipoCasoUso.buscarPorId(idEquipo));
 	}
 }

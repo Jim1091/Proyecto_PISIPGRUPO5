@@ -32,7 +32,7 @@
                                 <th>Costo de compra</th>
                                 <th>Costo de venta</th>
                                 <th>Stock</th>
-                                <th>Estado</th>
+                                <th>Proveedor</th>
                                 <th>Acciones</th>
                             </tr>
                         </thead>
@@ -46,7 +46,7 @@
                                 <td th:text="${materialdato.costoCompra}"></td>
                                 <td th:text="${materialdato.costoVenta}"></td>
                                 <td th:text="${materialdato.stock}"></td>
-                                <td th:text="${materialdato.estado}"></td>
+                                <td th:text="${materialdato.fkProveedor.proveedor}"></td>
                                 <td>
                                     <a href="" class="btn btn-sm btn-primary" title="Editar">
                                         <i class="fa-solid fa-pen-to-square"></i>

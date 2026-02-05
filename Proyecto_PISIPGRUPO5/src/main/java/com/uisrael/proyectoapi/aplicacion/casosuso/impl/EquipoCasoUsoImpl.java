@@ -14,12 +14,12 @@ public class EquipoCasoUsoImpl implements IEquipoCasoUso{
 	}
 
 	@Override
-	public Equipo crear(Equipo equipo) {
+	public Equipo guardar(Equipo equipo) {
 		return repositorio.guardar(equipo);
 	}
 
 	@Override
-	public Equipo obtenerPorId(int idEquipo) {
+	public Equipo buscarPorId(int idEquipo) {
 		return repositorio.buscarPorId(idEquipo).orElseThrow(() -> new RuntimeException("Equipo no encontrado"));
 	}
 

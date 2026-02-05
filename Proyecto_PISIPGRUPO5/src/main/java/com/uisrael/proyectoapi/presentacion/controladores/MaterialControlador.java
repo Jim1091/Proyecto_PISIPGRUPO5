@@ -36,5 +36,10 @@ public class MaterialControlador {
 		public MaterialResponseDTO crear(@Valid @RequestBody MaterialRequestDTO request) {
 			return mapper.toResponseDto(materialCasoUso.guardar(mapper.toDomain(request)));
 
-}
+	}
+	
+	@GetMapping("buscarId")
+	public MaterialResponseDTO obtenerPorId(int idMaterial) {
+		return mapper.toResponseDto(materialCasoUso.buscarPorId(idMaterial));
+	}
 }

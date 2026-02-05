@@ -1,6 +1,8 @@
 package com.uisrael.proyectoapi.presentacion.dto.response;
 
-import java.math.BigDecimal;	
+import java.math.BigDecimal;
+
+import com.uisrael.proyectoapi.dominio.entidades.Proveedor;	
 
 public class MaterialResponseDTO {
 	private int idMaterial;
@@ -9,6 +11,7 @@ public class MaterialResponseDTO {
 	private String descripcion;
 	private BigDecimal costoCompra;
 	private BigDecimal costoVenta;
+	private Proveedor fkProveedor;
 	private Integer stock;
 	private boolean estado;
 	
@@ -47,6 +50,12 @@ public class MaterialResponseDTO {
 	}
 	public void setCostoVenta(BigDecimal costoVenta) {
 		this.costoVenta = costoVenta;
+	}
+	public Proveedor getFkProveedor() {
+		return fkProveedor;
+	}
+	public void setFkProveedor(Proveedor fkProveedor) {
+		this.fkProveedor = fkProveedor;
 	}
 	public Integer getStock() {
 		return stock;

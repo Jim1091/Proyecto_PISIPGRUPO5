@@ -29,10 +29,6 @@ public class MaterialJpa implements Serializable{
 	private boolean estado; //true: activo - false: eliminado
 	
 	@ManyToOne
-	@JoinColumn(name = "fkOrden")
-	private OrdenJpa fkOrden;
-	
-	@ManyToOne
 	@JoinColumn(name = "fkProveedor")
 	private ProveedorJpa fkProveedor;
 	

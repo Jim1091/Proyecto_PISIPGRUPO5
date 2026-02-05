@@ -12,7 +12,6 @@ public final class Material {
 	private final BigDecimal costoVenta;
 	private final Integer stock; // Puede ser null
 	private final boolean estado; //true: activo - false: eliminado
-	private Orden fkOrden;
 	private Proveedor fkProveedor;
 	
 	public Material(int idMaterial, String codigoMaterial, String nombre, String descripcion, BigDecimal costoCompra,
@@ -26,16 +25,7 @@ public final class Material {
 		this.costoVenta = costoVenta;
 		this.stock = stock;
 		this.estado = estado;
-		this.fkOrden = fkOrden;
 		this.fkProveedor = fkProveedor;
-	}
-
-	public Orden getFkOrden() {
-		return fkOrden;
-	}
-
-	public void setFkOrden(Orden fkOrden) {
-		this.fkOrden = fkOrden;
 	}
 
 	public Proveedor getFkProveedor() {
@@ -82,7 +72,7 @@ public final class Material {
 	public String toString() {
 		return "Material [idMaterial=" + idMaterial + ", codigoMaterial=" + codigoMaterial + ", nombre=" + nombre
 				+ ", descripcion=" + descripcion + ", costoCompra=" + costoCompra + ", costoVenta=" + costoVenta
-				+ ", stock=" + stock + ", estado=" + estado + ", fkOrden=" + fkOrden + ", fkProveedor=" + fkProveedor
+				+ ", stock=" + stock + ", estado=" + estado + ", fkProveedor=" + fkProveedor
 				+ "]";
 	}
 

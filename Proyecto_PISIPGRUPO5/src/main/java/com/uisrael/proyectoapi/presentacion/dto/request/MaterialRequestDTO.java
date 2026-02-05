@@ -2,6 +2,8 @@ package com.uisrael.proyectoapi.presentacion.dto.request;
 
 import java.math.BigDecimal;
 
+import com.uisrael.proyectoapi.dominio.entidades.Proveedor;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.PositiveOrZero;
@@ -23,5 +25,7 @@ public class MaterialRequestDTO {
 	private  Integer stock; 
 	
 	private  boolean estado; 
+	
+	private Proveedor fkProveedor;
 
 }

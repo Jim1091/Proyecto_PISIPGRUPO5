@@ -9,54 +9,54 @@
 </head>
 
 <body>
-<div layout:fragment="espaciopaginas">
+	<div layout:fragment="espaciopaginas">
+		<h2><span class="material-icons">add_circle</span> Añadir Proveedor</h2>
 
-<h2><span class="material-icons">add_circle</span> Añadir Proveedor</h2>
-
-
-<form class="form-centronet">
-
-  <div class="form-group">
-    <label>Empresa</label>
-    <input type="text" placeholder="Ingrese el nombre del proveedor">
-  </div>
-
- <div class="form-group">
-    <label>Nombres</label>
-    <input type="text" placeholder="Ingrese el nombre del empleado">
- </div>
-  <div class="form-group">
-    <label>Apellidos</label>
-    <input type="text" placeholder="Ingrese apellido del empleado">
-  </div>
-
-  <div class="form-group">
-    <label>Teléfono</label>
-    <input type="text" placeholder="Ingrese teléfono">
-  </div>
-
-  <div class="form-group">
-    <label>Correo</label>
-    <input type="email" placeholder="Ingrese correo">
-  </div>
-
-  <div class="form-group">
-    <label>Notas</label>
-    <input type="text" placeholder="Observaciones del proveedor">
-  </div>
-
-  <div class="form-actions">
-					<button type="submit" class="btn-centronet">
-						<i class="fa fa-save"></i> Guardar
-					</button>
-
-					<a th:href="@{/proveedores}" class="btn-outline"> <i
-						class="fa fa-times"></i> Cancelar
-					</a>
-				</div>
-
-
-</form>
+			<form th:action="@{/proveedores/guardar}" th:object="${proveedor}"
+				method="post">
+			
+			  <div class="form-group">
+			    		<label for="txtproveedor" class="form-label">Empresa</label><input th:field="*{proveedor}"
+			    			type="text" class="form-control" id="txtproveedor">
+						</div>
+			
+			 <div class="form-group">
+			    		<label for="txtnombreContacto" class="form-label">Nombres</label><input th:field="*{nombreContacto}"
+			    			type="text" class="form-control" id="txtnombreContacto">
+						</div>
+			 
+			  <div class="form-group">
+			    		<label for="txtapellidoContacto" class="form-label">Apellidos</label><input th:field="*{apellidoContacto}"
+			    			type="text" class="form-control" id="txtapellidoContacto">
+						</div>
+			
+			  <div class="form-group">
+			    		<label for="txttelefono" class="form-label">Teléfono</label><input th:field="*{telefono}"
+			    			type="text" class="form-control" id="txttelefono">
+						</div>
+			
+			  <div class="form-group">
+			    		<label for="txtcorreo" class="form-label">Correo</label><input th:field="*{correo}"
+			    			type="text" class="form-control" id="txtcorreo">
+						</div>
+			
+			  <div class="form-group">
+			    		<label for="txtnotas" class="form-label">Notas</label><input th:field="*{notas}"
+			    			type="text" class="form-control" id="txtnotas">
+						</div>
+			
+			  <div class="form-actions">
+								<button type="submit" class="btn-centronet">
+									<i class="fa fa-save"></i> Guardar
+								</button>
+			
+								<a th:href="@{/proveedores}" class="btn-outline"> <i
+									class="fa fa-times"></i> Cancelar
+								</a>
+							</div>
+			
+			
+			</form>
 
 </div>
 </body>

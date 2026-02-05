@@ -32,6 +32,7 @@
                                 <th>Modelo</th>
                                 <th>Serial</th>
                                 <th>Estado del Equipo</th>
+                                <th>Orden</th>
                                 <th>Observaciones</th>
                                 <th>Acciones</th>
                             </tr>
@@ -45,6 +46,7 @@
                                 <td th:text="${equipodato.modelo}"></td>
                                 <td th:text="${equipodato.serial}"></td>
                                 <td th:text="${equipodato.estadoEquipo}"></td>
+                                <td th:text="${equipodato.fkOrden.codigoOrden}"></td>
                                 <td th:text="${equipodato.observaciones}"></td>
                                 <td>
                                     <a href="" class="btn btn-sm btn-primary" title="Editar">

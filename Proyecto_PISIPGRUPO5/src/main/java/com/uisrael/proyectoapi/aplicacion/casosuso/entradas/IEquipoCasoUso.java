@@ -6,9 +6,9 @@ import com.uisrael.proyectoapi.dominio.entidades.Equipo;
 
 public interface IEquipoCasoUso {
 	
-	Equipo crear(Equipo equipo);
+	Equipo guardar(Equipo equipo);
 	
-	Equipo obtenerPorId(int idEquipo);
+	Equipo buscarPorId(int idEquipo);
 	
 	List<Equipo> listarTodos();
 	
