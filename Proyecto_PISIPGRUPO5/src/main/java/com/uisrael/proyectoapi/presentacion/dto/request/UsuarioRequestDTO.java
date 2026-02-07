@@ -23,5 +23,8 @@ public class UsuarioRequestDTO {
 	private  LocalDateTime creadoEn;
 	
 	private  boolean estado; 
+	
+	private String password;
+
 
 }

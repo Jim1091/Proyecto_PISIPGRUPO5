@@ -9,37 +9,42 @@ import com.uisrael.proyectoapi.infraestructura.persistencia.jpa.UsuarioJpa;
 import com.uisrael.proyectoapi.infraestructura.persistencia.mapeadores.IUsuarioJpaMapper;
 import com.uisrael.proyectoapi.infraestructura.repositorios.IUsuarioJpaRepositorio;
 
-public class UsuarioRepositorioImpl implements IUsuarioRepositorio{
 
-	//dependencias
-	private final IUsuarioJpaRepositorio jpaRepositorio;
-	private final IUsuarioJpaMapper entityMapper;
-	
-	//constructor
-	public UsuarioRepositorioImpl(IUsuarioJpaRepositorio jpaRepositorio, IUsuarioJpaMapper entityMapper) {
-		this.jpaRepositorio = jpaRepositorio;
-		this.entityMapper = entityMapper;
-	}
+public class UsuarioRepositorioImpl implements IUsuarioRepositorio {
 
-	@Override
-	public Usuario guardar(Usuario usuario) {
-		UsuarioJpa entity= entityMapper.toEntity(usuario);
-		UsuarioJpa guardado=jpaRepositorio.save(entity);
-		return entityMapper.toDomain(guardado);
-	}
+    private final IUsuarioJpaRepositorio jpaRepositorio;
+    private final IUsuarioJpaMapper entityMapper;
 
-	@Override
-	public Optional<Usuario> buscarPorId(int idUsuario) {
-		return jpaRepositorio.findById(idUsuario).map(entityMapper::toDomain);
-	}
+    public UsuarioRepositorioImpl(IUsuarioJpaRepositorio jpaRepositorio, IUsuarioJpaMapper entityMapper) {
+        this.jpaRepositorio = jpaRepositorio;
+        this.entityMapper = entityMapper;
+    }
 
-	@Override
-	public List<Usuario> listarTodos() {
-		return jpaRepositorio.findAll().stream().map(entityMapper::toDomain).toList();
-	}
+    @Override
+    public Usuario guardar(Usuario usuario) {
+        UsuarioJpa entity = entityMapper.toEntity(usuario);
+        UsuarioJpa guardado = jpaRepositorio.save(entity);
+        return entityMapper.toDomain(guardado);
+    }
 
-	@Override
-	public void eliminar(int idUsuario) {
-		jpaRepositorio.deleteById(idUsuario);
-	}
+    @Override
+    public Optional<Usuario> buscarPorId(int idUsuario) {
+        return jpaRepositorio.findById(idUsuario).map(entityMapper::toDomain);
+    }
+
+    @Override
+    public Optional<Usuario> buscarPorUsuario(String usuario) {
+        return jpaRepositorio.findByUsuario(usuario).map(entityMapper::toDomain);
+    }
+
+    @Override
+    public List<Usuario> listarTodos() {
+        return jpaRepositorio.findAll().stream().map(entityMapper::toDomain).toList();
+    }
+
+    @Override
+    public void eliminar(int idUsuario) {
+        jpaRepositorio.deleteById(idUsuario);
+    }
 }
+

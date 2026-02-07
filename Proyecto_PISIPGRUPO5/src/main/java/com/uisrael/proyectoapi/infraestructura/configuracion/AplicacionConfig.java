@@ -87,7 +87,7 @@ import com.uisrael.proyectoapi.infraestructura.repositorios.IPagoJpaRepositorio;
 import com.uisrael.proyectoapi.infraestructura.repositorios.IPrioridadJpaRepositorio;
 import com.uisrael.proyectoapi.infraestructura.repositorios.IProveedorJpaRepositorio;
 import com.uisrael.proyectoapi.infraestructura.repositorios.IUsuarioJpaRepositorio;
-
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 @Configuration
 public class AplicacionConfig {
 
@@ -244,7 +244,7 @@ public class AplicacionConfig {
 	}
 
 	@Bean
-	IUsuarioCasoUso usuarioCasoUso(IUsuarioRepositorio repositorio) {
-		return new UsuarioCasoUsoImpl(repositorio);
+	 IUsuarioCasoUso usuarioCasoUso(IUsuarioRepositorio repositorio, BCryptPasswordEncoder encoder) {
+	    return new UsuarioCasoUsoImpl(repositorio, encoder);
 	}
 }

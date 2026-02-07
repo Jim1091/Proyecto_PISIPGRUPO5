@@ -1,63 +1,139 @@
 <!doctype html>
 <html xmlns:th="http://www.thymeleaf.org"
-	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
-	layout:decorate="/plantilla/plantillaui">
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
 
 <head>
-<meta charset="utf-8">
-<title>Nuevo Usuario</title>
+  <meta charset="utf-8">
+  <title th:text="${modo == 'editar' ? 'Editar Usuario' : 'Añadir Usuario'}">Añadir Usuario</title>
+
+  <style>
+    .form-actions{
+      display:flex;
+      gap:18px;
+      align-items:center;
+      justify-content:center;
+      margin-top:22px;
+      padding-bottom: 10px;
+    }
+    .pass-wrap{
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .btn-eye{
+      border: 1px solid rgba(0,0,0,0.25);
+      background: #fff;
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      line-height: 1;
+    }
+  </style>
 </head>
 
 <body>
-  <div layout:fragment="espaciopaginas">
+<div layout:fragment="espaciopaginas">
 
-    <h2><span class="material-icons">add_circle</span> Añadir Usuario</h2>
+  <h2>
+    <span class="material-icons">add_circle</span>
+    <span th:text="${modo == 'editar' ? 'Editar Usuario' : 'Añadir Usuario'}">Añadir Usuario</span>
+  </h2>
 
-    <div class="form-centronet">
+  <form class="form-centronet"
+        th:object="${usuario}"
+        th:action="${modo == 'editar'} ? @{/usuarios/actualizar} : @{/usuarios/guardar}"
+        method="post">
 
-      <div class="form-group">
-        <label>Cédula</label>
-        <input type="text" placeholder="Ingrese la cédula">
-      </div>
+    <!-- id oculto para editar -->
+    <input type="hidden" th:field="*{idUsuario}"/>
 
-      <div class="form-group">
-        <label>Nombres</label>
-        <input type="text" placeholder="Ingrese nombres">
-      </div>
-
-      <div class="form-group">
-        <label>Apellidos</label>
-        <input type="text" placeholder="Ingrese apellidos">
-      </div>
-
-      <div class="form-group">
-        <label>Correo</label>
-        <input type="email" placeholder="Ingrese el correo">
-      </div>
-
-      <div class="form-group">
-        <label>Teléfono</label>
-        <input type="text" placeholder="Ingrese el teléfono">
-      </div>
-
-      <div class="form-group">
-        <label>Dirección</label>
-        <input type="text" placeholder="Ingrese la dirección">
-      </div>
-
-      <div class="form-actions">
-        <button type="submit" class="btn-centronet">
-          <i class="fa fa-save"></i> Guardar
-        </button>
-
-        <a th:href="@{/usuarios}" class="btn-outline">
-          <i class="fa fa-times"></i> Cancelar
-        </a>
-      </div>
-
+    <div class="form-group">
+      <label>Nombre</label>
+      <input type="text" th:field="*{nombre}" placeholder="Ingrese el nombre" required>
     </div>
 
-  </div>
-</body>
+    <div class="form-group">
+      <label>Apellido</label>
+      <input type="text" th:field="*{apellido}" placeholder="Ingrese el apellido" required>
+    </div>
 
+    <div class="form-group">
+      <label>Rol</label>
+      <select th:field="*{rol}" required>
+        <option value="" selected>Seleccione</option>
+        <option value="ADMIN">ADMIN</option>
+        <option value="TECNICO">TECNICO</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Teléfono</label>
+      <input type="text" th:field="*{telefono}" placeholder="Ingrese el teléfono">
+    </div>
+
+    <div class="form-group">
+      <label>Correo</label>
+      <input type="email" th:field="*{correo}" placeholder="correo@ejemplo.com">
+    </div>
+
+    <div class="form-group">
+      <label>Estado</label>
+      <select th:field="*{estado}">
+        <option th:value="true">Activo</option>
+        <option th:value="false">Inactivo</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Usuario</label>
+      <input type="text" th:field="*{usuario}" placeholder="Ingrese el usuario" required>
+    </div>
+
+    <div class="form-group">
+      <label>Contraseña</label>
+
+      <div class="pass-wrap">
+        <input id="password" type="password" th:field="*{password}" placeholder="Ingrese contraseña"
+               th:required="${modo != 'editar'}">
+
+        <button class="btn-eye" type="button" onclick="togglePassword()" title="Ver contraseña">
+          <i class="fa-solid fa-eye"></i>
+        </button>
+      </div>
+
+      <small th:if="${modo == 'editar'}" style="display:block; margin-top:6px; opacity:.75;">
+        Si no vas a cambiar la contraseña, déjala vacía
+      </small>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn-centronet">
+        <i class="fa-solid fa-floppy-disk"></i>
+        Guardar
+      </button>
+
+   	 	<a th:href="@{/usuarios}" class="btn-outline"> <i
+		class="fa fa-times"></i> Cancelar
+		</a>
+    </div>
+
+  </form>
+
+  <script>
+    function togglePassword(){
+      const input = document.getElementById("password")
+      const icon = event.currentTarget.querySelector("i")
+      if(input.type === "password"){
+        input.type = "text"
+        if(icon){ icon.classList.remove("fa-eye"); icon.classList.add("fa-eye-slash") }
+      }else{
+        input.type = "password"
+        if(icon){ icon.classList.remove("fa-eye-slash"); icon.classList.add("fa-eye") }
+      }
+    }
+  </script>
+
+</div>
+</body>
 </html>

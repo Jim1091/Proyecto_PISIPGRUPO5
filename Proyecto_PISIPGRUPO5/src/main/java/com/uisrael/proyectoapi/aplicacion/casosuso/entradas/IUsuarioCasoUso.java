@@ -5,7 +5,8 @@ import java.util.List;
 import com.uisrael.proyectoapi.dominio.entidades.Usuario;
 
 public interface IUsuarioCasoUso {
-Usuario guardar(Usuario usuario);
+    
+	Usuario guardar(Usuario usuario);
 	
 	Usuario buscarPorId(int idUsuario);
 	

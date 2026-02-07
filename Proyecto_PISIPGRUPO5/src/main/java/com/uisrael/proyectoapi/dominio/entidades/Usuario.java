@@ -13,9 +13,10 @@ public final class Usuario {
 	private final String correo;
 	private final LocalDateTime creadoEn;
 	private final boolean estado; //true: activo - false: eliminado
+	private final String passwordHash;
 	
 	public Usuario(int idUsuario, String usuario, String nombre, String apellido, String rol, String telefono,
-			String correo, LocalDateTime creadoEn, boolean estado) {
+			String correo, LocalDateTime creadoEn, boolean estado, String passwordHash) {
 		this.idUsuario = idUsuario;
 		this.usuario = usuario;
 		this.nombre = nombre;
@@ -25,7 +26,10 @@ public final class Usuario {
 		this.correo = correo;
 		this.creadoEn = creadoEn;
 		this.estado = estado;
+		this.passwordHash = passwordHash;
 	}
+
+
 
 	public int getIdUsuario() {
 		return idUsuario;
@@ -62,11 +66,22 @@ public final class Usuario {
 	public boolean isEstado() {
 		return estado;
 	}
+	
+	
+	public String getPasswordHash() {
+		return passwordHash;
+	}
+
+
 
 	@Override
 	public String toString() {
 		return "Usuario [idUsuario=" + idUsuario + ", usuario=" + usuario + ", nombre=" + nombre + ", apellido="
 				+ apellido + ", rol=" + rol + ", telefono=" + telefono + ", correo=" + correo + ", creadoEn=" + creadoEn
-				+ ", estado=" + estado + "]";
+				+ ", estado=" + estado + ", passwordHash=" + passwordHash + "]";
 	}
+
+	
+	
+
 }

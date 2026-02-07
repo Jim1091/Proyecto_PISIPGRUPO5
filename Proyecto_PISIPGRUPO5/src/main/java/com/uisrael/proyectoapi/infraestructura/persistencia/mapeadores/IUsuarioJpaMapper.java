@@ -12,5 +12,6 @@ public interface IUsuarioJpaMapper {
 	Usuario toDomain(UsuarioJpa entity);
 	
 	@Mapping(target = "creadoEn", ignore = true)
+	@Mapping(target = "passwordHash", source = "passwordHash")
 	UsuarioJpa toEntity(Usuario usuario);
 }

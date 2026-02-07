@@ -31,6 +31,8 @@ public class UsuarioJpa implements Serializable{
 	@Column(name = "creado_en", nullable = false, updatable = false)
 	private LocalDateTime creadoEn;
 	private boolean estado; //true: activo - false: eliminado
+	@Column(name = "password_hash", nullable = false)
+	private String passwordHash;
 	
 	/*@OneToMany(mappedBy = "fkUsuario")
     private List<OrdenJpa> orden;*/
