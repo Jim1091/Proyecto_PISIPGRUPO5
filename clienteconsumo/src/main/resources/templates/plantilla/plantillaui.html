@@ -20,9 +20,9 @@
   <div class="body-wrapper">
     <aside class="mdc-drawer mdc-drawer--dismissible mdc-drawer--open">
       <div class="mdc-drawer__header">
-        <a href="../../index.html" class="brand-logo">
-          <img th:src="@{/assets/images/logo.png}" alt="logo" class="logo-img">
-        </a>
+        <a th:href="@{/dashboard}" class="brand-logo">
+		  <img th:src="@{/assets/images/logo.png}" alt="logo" class="logo-img">
+		</a>
       </div>
 
       <div class="mdc-drawer__content">
@@ -34,8 +34,8 @@
         <div class="mdc-list-group">
           <nav class="mdc-list mdc-drawer-menu">
             <div class="mdc-list-item mdc-drawer-item">
-              <a class="mdc-drawer-link" href="../../index.html">
-                <i class="material-icons mdc-list-item__start-detail mdc-drawer-item-icon" aria-hidden="true">home</i>
+			  <a class="mdc-drawer-link" th:href="@{/dashboard}">
+			    <i class="material-icons mdc-list-item__start-detail mdc-drawer-item-icon" aria-hidden="true">home</i>
                 Dashboard
               </a>
             </div>
@@ -169,7 +169,7 @@
               <button class="mdc-button mdc-menu-button">
                 <span class="d-flex align-items-center">
                   <span class="figure">
-                    <img src="../../../assets/images/faces/face1.jpg" alt="user" class="user">
+                    <img th:src="@{/assets/images/faces/face1.jpg}" alt="user" class="user">
                   </span>
                   <span class="user-name">Centronet</span>
                 </span>
@@ -353,9 +353,10 @@
     </div>
   </div>
 
-  <script src="../assets/js/preloader.js"></script>
-  <script src="../../../assets/vendors/js/vendor.bundle.base.js"></script>
-  <script src="../../../assets/js/material.js"></script>
-  <script src="../../../assets/js/misc.js"></script>
+	<script th:src="@{/assets/js/preloader.js}"></script>
+	<script th:src="@{/assets/vendors/js/vendor.bundle.base.js}"></script>
+	<script th:src="@{/assets/js/material.js}"></script>
+	<script th:src="@{/assets/js/misc.js}"></script>
+
 </body>
 </html>
