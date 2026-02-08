@@ -24,9 +24,9 @@ import jakarta.validation.Valid;
 public class OrdenControlador {
 	private final IOrdenCasoUso ordenCasoUso;
 	private final IOrdenDtoMapper mapper;
-	private final IOrdenJpaRepositorio ordenJpaRepositorio; // AGREGAR ESTA LÍNEA
+	private final IOrdenJpaRepositorio ordenJpaRepositorio; 
 	
-	// ACTUALIZAR EL CONSTRUCTOR
+	
 	public OrdenControlador(IOrdenCasoUso ordenCasoUso, IOrdenDtoMapper mapper, 
 	                        IOrdenJpaRepositorio ordenJpaRepositorio) {
 		this.ordenCasoUso = ordenCasoUso;
