@@ -15,5 +15,4 @@ public class ClienteRequestDTO {
 	private String correo;
 	private String direccion;
 	private LocalDateTime creadoEn;
-	private boolean estado;
 }

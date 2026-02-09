@@ -12,5 +12,6 @@ public interface IClienteJpaMapper {
     Cliente toDomain(ClienteJpa entity);
 
     @Mapping(target = "creadoEn", ignore = true)
+    @Mapping(target = "idCliente", source = "idCliente") // asegurar que pase el id
     ClienteJpa toEntity(Cliente cliente);
 }

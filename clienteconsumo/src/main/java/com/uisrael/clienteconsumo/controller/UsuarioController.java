@@ -64,7 +64,7 @@ public class UsuarioController {
     // ✅ ACTUALIZAR (editar)
     @PostMapping("/actualizar")
     public String actualizar(@ModelAttribute("usuario") UsuarioRequestDTO dto) {
-        usuarioServicio.actualizarUsuario(dto.getIdUsuario(), dto);
+        usuarioServicio.actualizarUsuario(dto.getIdUsuario(null), dto);
         return "redirect:/usuarios";
     }
 

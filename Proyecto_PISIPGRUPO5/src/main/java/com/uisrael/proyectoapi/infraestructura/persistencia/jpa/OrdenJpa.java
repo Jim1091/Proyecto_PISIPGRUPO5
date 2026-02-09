@@ -37,21 +37,15 @@ public class OrdenJpa implements Serializable{
 	@Column(name = "creado_en", nullable = false, updatable = false)
 	private LocalDateTime creadoEn;
 	private boolean estado; //true: activo - false: eliminado
+	private String estadoOrden;
+	
 	
 	@ManyToOne
-	@JoinColumn(name = "fkCliente")
+	@JoinColumn(name = "fk_cliente")
 	private ClienteJpa fkCliente;
-	
+		
 	@ManyToOne
-	@JoinColumn(name = "fkPrioridad")
-	private PrioridadJpa fkPrioridad;
-	
-	@ManyToOne
-	@JoinColumn(name = "fkEstadoOrden")
-	private EstadoOrdenJpa fkEstadoOrden;
-	
-	@ManyToOne
-	@JoinColumn(name = "fkUsuario")
+	@JoinColumn(name = "fk_usuario")
 	private UsuarioJpa fkUsuario;
 	
 	/*@OneToMany(mappedBy = "fkOrden")

@@ -15,14 +15,13 @@ public final class Orden {
 	private final boolean pagado;
 	private final LocalDateTime creadoEn;
 	private final boolean estado; //true: activo - false: eliminado
+	private final String estadoOrden;
 	private Cliente fkCliente;
-	private Prioridad fkPrioridad;
-	private EstadoOrden fkEstadoOrden;
 	private Usuario fkUsuario;
 	
 	public Orden(int idOrden, String codigoOrden, LocalDateTime fechaIngreso, LocalDateTime fechaSalida,
 			String detalleProblema, String observaciones, BigDecimal totalCobro, boolean pagado, LocalDateTime creadoEn,
-			boolean estado, Cliente fkCliente, Prioridad fkPrioridad, EstadoOrden fkEstadoOrden, Usuario fkUsuario) {
+			boolean estado, String estadoOrden, Cliente fkCliente, Usuario fkUsuario) {
 		super();
 		this.idOrden = idOrden;
 		this.codigoOrden = codigoOrden;
@@ -34,9 +33,8 @@ public final class Orden {
 		this.pagado = pagado;
 		this.creadoEn = creadoEn;
 		this.estado = estado;
+		this.estadoOrden = estadoOrden;
 		this.fkCliente = fkCliente;
-		this.fkPrioridad = fkPrioridad;
-		this.fkEstadoOrden = fkEstadoOrden;
 		this.fkUsuario = fkUsuario;
 	}
 
@@ -46,22 +44,6 @@ public final class Orden {
 
 	public void setFkCliente(Cliente fkCliente) {
 		this.fkCliente = fkCliente;
-	}
-
-	public Prioridad getFkPrioridad() {
-		return fkPrioridad;
-	}
-
-	public void setFkPrioridad(Prioridad fkPrioridad) {
-		this.fkPrioridad = fkPrioridad;
-	}
-
-	public EstadoOrden getFkEstadoOrden() {
-		return fkEstadoOrden;
-	}
-
-	public void setFkEstadoOrden(EstadoOrden fkEstadoOrden) {
-		this.fkEstadoOrden = fkEstadoOrden;
 	}
 
 	public Usuario getFkUsuario() {
@@ -112,12 +94,16 @@ public final class Orden {
 		return estado;
 	}
 
+	public String getEstadoOrden() {
+		return estadoOrden;
+	}
+
 	@Override
 	public String toString() {
 		return "Orden [idOrden=" + idOrden + ", codigoOrden=" + codigoOrden + ", fechaIngreso=" + fechaIngreso
 				+ ", fechaSalida=" + fechaSalida + ", detalleProblema=" + detalleProblema + ", observaciones="
 				+ observaciones + ", totalCobro=" + totalCobro + ", pagado=" + pagado + ", creadoEn=" + creadoEn
-				+ ", estado=" + estado + ", fkCliente=" + fkCliente + ", fkPrioridad=" + fkPrioridad
-				+ ", fkEstadoOrden=" + fkEstadoOrden + ", fkUsuario=" + fkUsuario + "]";
+				+ ", estado=" + estado + ", estadoOrden=" + estadoOrden + ", fkCliente=" + fkCliente + ", fkUsuario="
+				+ fkUsuario + "]";
 	}
 }

@@ -31,5 +31,21 @@ public class ClienteServicioImpl implements IClienteServicio{
 		webcliente.post().uri("/clientes").bodyValue(dto).retrieve().toBodilessEntity().block();
 		
 	}
+	
+	//buscar(para editar)
+	@Override
+	public ClienteResponseDTO buscarPorId(int idCliente) {
+		return webcliente.get().uri("/cliente/buscarId").retrieve().bodyToFlux(ClienteResponseDTO.class).blockFirst();
+	}
 
+	//eliminar
+	@Override
+	public void eliminarCliente(int idCliente) {
+	    webcliente.delete()
+	        .uri("/clientes?idCliente=" + idCliente)
+	        .retrieve()
+	        .toBodilessEntity()
+	        .block();
+	}
+	
 }

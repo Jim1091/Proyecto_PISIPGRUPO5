@@ -23,7 +23,5 @@ public class ClienteRequestDTO {
 	private String direccion;
 	
 	private LocalDateTime creadoEn;
-
-	private boolean estado;
 	
 }

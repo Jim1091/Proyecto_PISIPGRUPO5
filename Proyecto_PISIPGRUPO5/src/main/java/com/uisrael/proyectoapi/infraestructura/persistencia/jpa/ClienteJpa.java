@@ -31,8 +31,6 @@ public class ClienteJpa implements Serializable{
     @Column(name = "creado_en", nullable = false, updatable = false)
     private LocalDateTime creadoEn;
 
-    private boolean estado; // true: activo - false: eliminado
-
     /*@OneToMany(mappedBy = "fkCliente")
     private List<OrdenJpa> orden;*/
 }

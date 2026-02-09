@@ -3,6 +3,9 @@ package com.uisrael.proyectoapi.presentacion.dto.response;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
+import com.uisrael.proyectoapi.presentacion.dto.request.ClienteRequestDTO;
+import com.uisrael.proyectoapi.presentacion.dto.request.UsuarioRequestDTO;
+
 public class OrdenResponseDTO {
 
 	private int idOrden;
@@ -15,7 +18,9 @@ public class OrdenResponseDTO {
 	private boolean pagado;
 	private LocalDateTime creadoEn;
 	private boolean estado;
-	
+	private String estadoOrden;
+	private ClienteRequestDTO fkCliente;
+	private UsuarioRequestDTO fkUsuario;
 	public int getIdOrden() {
 		return idOrden;
 	}
@@ -76,4 +81,24 @@ public class OrdenResponseDTO {
 	public void setEstado(boolean estado) {
 		this.estado = estado;
 	}
+	public String getEstadoOrden() {
+		return estadoOrden;
+	}
+	public void setEstadoOrden(String estadoOrden) {
+		this.estadoOrden = estadoOrden;
+	}
+	public ClienteRequestDTO getFkCliente() {
+		return fkCliente;
+	}
+	public void setFkCliente(ClienteRequestDTO fkCliente) {
+		this.fkCliente = fkCliente;
+	}
+	public UsuarioRequestDTO getFkUsuario() {
+		return fkUsuario;
+	}
+	public void setFkUsuario(UsuarioRequestDTO fkUsuario) {
+		this.fkUsuario = fkUsuario;
+	}
+	
+	
 }

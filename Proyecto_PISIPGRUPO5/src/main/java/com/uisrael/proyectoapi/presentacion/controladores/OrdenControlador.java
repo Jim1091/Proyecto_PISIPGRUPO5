@@ -39,7 +39,6 @@ public class OrdenControlador {
 		return ordenCasoUso.listarTodos().stream().map(mapper::toResponseDto).toList();
 	}
 	
-	// AGREGAR ESTE NUEVO ENDPOINT
 	@GetMapping("/dashboard")
 	public List<IOrdenDashboardProjection> dashboardOrdenes() {
 		return ordenJpaRepositorio.dashboardOrdenes();

@@ -11,4 +11,7 @@ public interface IClienteServicio {
 	
 	void crearCliente(ClienteRequestDTO dto);
 	
+	ClienteResponseDTO buscarPorId(int idCliente);
+	
+	void eliminarCliente(int idCliente);
 }

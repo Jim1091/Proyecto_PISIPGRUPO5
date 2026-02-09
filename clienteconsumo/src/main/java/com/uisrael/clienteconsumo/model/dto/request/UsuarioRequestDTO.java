@@ -2,7 +2,7 @@ package com.uisrael.clienteconsumo.model.dto.request;
 
 public class UsuarioRequestDTO {
 
-    private int idUsuario;
+    private Integer idUsuario;
     private String usuario;
     private String nombre;
     private String apellido;
@@ -12,9 +12,7 @@ public class UsuarioRequestDTO {
     private boolean estado;
     private String password;
 
-    public UsuarioRequestDTO() {}
-
-    public int getIdUsuario() {
+    public Integer getIdUsuario(Integer idUsuario) {
         return idUsuario;
     }
 
@@ -85,4 +83,12 @@ public class UsuarioRequestDTO {
     public void setPassword(String password) {
         this.password = password;
     }
+
+	public Integer getIdUsuario() {
+		return idUsuario;
+	}
+
+	public void setIdUsuario(Integer idUsuario) {
+		this.idUsuario = idUsuario;
+	}
 }

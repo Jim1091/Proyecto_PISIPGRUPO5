@@ -12,7 +12,6 @@ public class ClienteResponseDTO {
 	private String correo;
 	private String direccion;
 	private LocalDateTime creadoEn;
-	private boolean estado;
 	
 	public int getIdCliente() {
 		return idCliente;
@@ -62,10 +61,4 @@ public class ClienteResponseDTO {
 	public void setCreadoEn(LocalDateTime creadoEn) {
 		this.creadoEn = creadoEn;
 	}
-	public boolean isEstado() {
-		return estado;
-	}
-	public void setEstado(boolean estado) {
-		this.estado = estado;
-	}	
 }

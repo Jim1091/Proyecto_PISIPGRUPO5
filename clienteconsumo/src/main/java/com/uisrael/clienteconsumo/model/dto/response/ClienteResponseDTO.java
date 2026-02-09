@@ -14,8 +14,5 @@ public class ClienteResponseDTO {
 	private String telefono;
 	private String correo;
 	private String direccion;
-	private LocalDateTime creadoEn;
-	private boolean estado;
-	
-	
+	private LocalDateTime creadoEn;	
 }

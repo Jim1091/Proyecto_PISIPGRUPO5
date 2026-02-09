@@ -12,10 +12,9 @@ public final class Cliente {
 	private final String correo;
 	private final String direccion;
 	private final LocalDateTime creadoEn;
-	private final boolean estado; //true: activo - false: eliminado
 	
 	public Cliente(int idCliente, String nombre, String apellido, String ci, String telefono, String correo,
-			String direccion, LocalDateTime creadoEn, boolean estado) {
+			String direccion, LocalDateTime creadoEn) {
 		this.idCliente = idCliente;
 		this.nombre = nombre;
 		this.apellido = apellido;
@@ -24,7 +23,6 @@ public final class Cliente {
 		this.correo = correo;
 		this.direccion = direccion;
 		this.creadoEn = creadoEn;
-		this.estado = estado;
 	}
 
 	public int getIdCliente() {
@@ -59,14 +57,10 @@ public final class Cliente {
 		return creadoEn;
 	}
 
-	public Boolean getEstado() {
-		return estado;
-	}
-
 	@Override
 	public String toString() {
 		return "Cliente [idCliente=" + idCliente + ", nombre=" + nombre + ", apellido=" + apellido + ", ci=" + ci
 				+ ", telefono=" + telefono + ", correo=" + correo + ", direccion=" + direccion + ", creadoEn="
-				+ creadoEn + ", estado=" + estado + "]";
+				+ creadoEn + "]";
 	}
 }
