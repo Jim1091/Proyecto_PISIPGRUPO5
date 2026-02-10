@@ -1,0 +1,56 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>Lista de Pagos</title>
+</head>
+
+<body>
+	<div layout:fragment="espaciopaginas">
+
+		<h2>Lista de Pagos</h2>
+
+	<a th:href="@{/pagos/nuevo}" class="btn-centronet">
+  				<i class="material-symbols-outlined">request_quote</i>
+  				Añadir Pago
+			</a>
+
+		<div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
+            <div class="mdc-card p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-dark-mdc">
+                        <thead>
+					<tr>
+						<th>Id</th>
+						<th>Monto</th>
+						<th>Método de Pago</th>
+						<th>Fecha de Pago</th>
+						<th>Encargado</th>
+						<th>Acciones</th>
+					</tr>
+				</thead>
+
+				<tbody>
+					<tr>
+					<tr th:each="pagodato: ${listapago}">
+						<td th:text="${pagodato.idPago}"></td>
+						<td th:text="${pagodato.monto}"></td>
+						<td th:text="${pagodato.metodoPago}"></td>
+						<td th:text="${pagodato.fechaPago}"></td>
+						<td th:text="${pagodato.registradoPor}"></td>
+						<td><a href="" class="btn btn-sm btn-primary" title="Editar"><i
+								class="fa-solid fa-pen-to-square"></i></a> <a href=""
+							class="btn btn-sm btn-danger" title="Eliminar"
+							onclick="return confirm('Seguro que deseas Eliminar?');"> <i
+								class="fa-solid fa-trash"></i></a></td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+	</div>
+</body>
+</html>

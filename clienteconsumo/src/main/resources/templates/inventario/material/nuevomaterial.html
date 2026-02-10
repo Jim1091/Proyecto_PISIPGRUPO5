@@ -1,0 +1,74 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>Nuevo Material</title>
+</head>
+
+<body>
+	<div layout:fragment="espaciopaginas">
+		<h2><span class="material-icons">add_circle</span> Añadir Material</h2>
+
+			<form th:action="@{/materiales/guardar}" th:object="${material}"
+				method="post">
+
+			  <div class="form-group">
+			    		<label for="txtnombre" class="form-label">Nombre</label><input th:field="*{nombre}"
+			    			type="text" class="form-control" id="txtnombre">
+						</div>
+			
+			<div class="form-group">
+			    		<label for="txtcodigoMaterial" class="form-label">Código Material</label><input th:field="*{codigoMaterial}"
+			    			type="text" class="form-control" id="txtcodigoMaterial">
+						</div>
+
+
+			<div class="form-group">
+			    		<label for="txtdescripcion" class="form-label">Descripción</label><input th:field="*{descripcion}"
+			    			type="text" class="form-control" id="txtdescripcion">
+						</div>
+			
+			  <div class="form-group">
+			    		<label for="txtstock" class="form-label">Stock</label><input th:field="*{stock}"
+			    			type="text" class="form-control" id="txtstock">
+						</div>
+			
+			  <div class="form-group">
+			    		<label for="txtcostoCompra" class="form-label">Costo de Compra</label><input th:field="*{costoCompra}"
+			    			type="text" class="form-control" id="txtcostoCompra">
+						</div>
+						
+				<div class="form-group">
+			    		<label for="txtcostoVenta" class="form-label">Costo de Venta</label><input th:field="*{costoVenta}"
+			    			type="text" class="form-control" id="txtcostoVenta">
+						</div>
+				
+			  <div class="form-group">
+    			<label class="form-label">Proveedor</label><select th:field="*{fkProveedor.idProveedor}"
+					name="tipomaterial" id="tipomaterial" class="form-control">
+					<option value="0">-- Seleccionar Proveedor --</option>
+					<option th:each= "tipo : ${listarProveedor}"
+							th:value="${tipo.idProveedor}"
+							th:text="${tipo.proveedor}">
+					</option>
+					</select>
+			</div>	
+			
+			  
+			
+			   <div class="form-actions">
+				<button type="submit" class="btn-centronet">
+				<i class="fa fa-save"></i> Guardar
+				</button>
+				<a th:href="@{/materiales}" class="btn-outline"> <i
+					class="fa fa-times"></i> Cancelar
+				</a>
+				</div>
+</form>
+
+</div>
+</body>
+</html>

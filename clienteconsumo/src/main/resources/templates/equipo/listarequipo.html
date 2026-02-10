@@ -1,0 +1,70 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+    <meta charset="utf-8">
+    <title>Equipos</title>
+</head>
+
+<body>
+    <!-- Este fragmento coincide con layout:fragment de tu plantilla -->
+    <div layout:fragment="espaciopaginas">
+
+        <h2>Lista de Equipos</h2>
+
+         <a th:href="@{/equipos/nuevo}" class="btn-centronet">
+  			<i class="material-symbols-outlined">devices</i>
+  				Añadir Equipo
+			</a>
+
+        <!-- TABLA (MISMA ESTRUCTURA) -->
+        <div class="mdc-layout-grid_cell stretch-card mdc-layout-grid_cell--span-12">
+            <div class="mdc-card p-0">
+                <div class="table-responsive">
+                     <table class="table table-hover table-dark-mdc">
+                        <thead>
+                            <tr>
+                                <th>Id</th>
+                                <th>Tipo</th>
+                                <th>Marca</th>
+                                <th>Modelo</th>
+                                <th>Serial</th>
+                                <th>Estado del Equipo</th>
+                                <th>Orden</th>
+                                <th>Observaciones</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr th:each="equipodato: ${listaequipo}">
+                                <td th:text="${equipodato.idEquipo}"></td>
+                                <td th:text="${equipodato.tipo}"></td>
+                                <td th:text="${equipodato.marca}"></td>
+                                <td th:text="${equipodato.modelo}"></td>
+                                <td th:text="${equipodato.serial}"></td>
+                                <td th:text="${equipodato.estadoEquipo}"></td>
+                                <td th:text="${equipodato.fkOrden.codigoOrden}"></td>
+                                <td th:text="${equipodato.observaciones}"></td>
+                                <td>
+                                    <a href="" class="btn btn-sm btn-primary" title="Editar">
+                                        <i class="fa-solid fa-pen-to-square"></i>
+                                    </a>
+                                    <a href="" class="btn btn-sm btn-danger" title="Eliminar" 
+                                       onclick="return confirm('Seguro que deseas Eliminar?');">
+                                        <i class="fa-solid fa-trash"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

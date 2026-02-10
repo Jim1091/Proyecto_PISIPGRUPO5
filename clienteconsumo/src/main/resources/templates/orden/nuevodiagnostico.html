@@ -1,0 +1,57 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="/plantilla/plantillaui">
+
+<head>
+<meta charset="utf-8">
+<title>Nuevo Diagnóstico</title>
+</head>
+
+<body>
+<div layout:fragment="espaciopaginas">
+
+<h2><span class="material-icons">add_circle</span> Añadir Diagnóstico</h2>
+
+  <form class="form-centronet">
+
+    <div class="form-group">
+      <label>Técnico</label>
+      <input type="number" placeholder="Ingrese el ID del técnico">
+    </div>
+
+    <div class="form-group">
+      <label>Estado</label>
+      <input type="number" placeholder="Ingrese el ID del estado">
+    </div>
+
+    <div class="form-group">
+      <label>Diagnóstico</label>
+      <input type="text" placeholder="Ingrese el diagnóstico">
+    </div>
+
+    <div class="form-group">
+      <label>Observaciones</label>
+      <input type="text" placeholder="Ingrese observaciones">
+    </div>
+
+    <div class="form-group">
+      <label>Creado por</label>
+      <input type="number" placeholder="ID del usuario creador">
+    </div>
+
+   <div class="form-actions">
+	<button type="submit" class="btn-centronet">
+	<i class="fa fa-save"></i> Guardar
+	</button>
+	<a th:href="@{/diagnosticos}" class="btn-outline"> <i
+		class="fa fa-times"></i> Cancelar
+	</a>
+</div>
+
+
+  </form>
+
+</div>
+</body>
+</html>
